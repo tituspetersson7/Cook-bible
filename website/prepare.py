@@ -299,7 +299,8 @@ def main() -> int:
 
 def build_nav(folder: Path, site: dict) -> list:
     items = []
-    for child in sorted(folder.iterdir(), key=lambda p: p.name):
+    # alphabetical, except that a preface always leads its folder
+    for child in sorted(folder.iterdir(), key=lambda p: (p.stem != "preface", p.name)):
         if child.is_dir():
             sub = build_nav(child, site)
             if not sub:
