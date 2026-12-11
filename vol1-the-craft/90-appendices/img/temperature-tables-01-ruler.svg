@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 896" width="1100" height="896" xmlns:c2pa="http://c2pa.org/manifest">
+<title>The temperature ruler</title>
+<style>.bg{fill:#F0F0E0}.t{font-family:Georgia,"Libre Baskerville",serif;fill:#201010}
+.h1{font-size:30px}.h2{font-size:18px}.sub{font-size:15px;fill:#4A3A32}.lab{font-size:14px}.small{font-size:12px;fill:#4A3A32}.halo{paint-order:stroke;stroke:#F0F0E0;stroke-width:4px;stroke-linejoin:round}.num{font-size:13px}.it{font-style:italic}
+.saf{stroke:#9E3A28;stroke-width:1.4;stroke-dasharray:5 4}</style>
+<rect class="bg" width="1100" height="896"/>
+<text class="t h1" x="50" y="56">The temperature ruler</text>
+<text class="t sub" x="50" y="84">Every core temperature in the book on one scale: where each thing is at its best, and where the safety rules fall.</text>
+<defs><linearGradient id="don" x1="0" x2="1"><stop offset="0.000" stop-color="#8A1C2C"/><stop offset="0.154" stop-color="#9A2434"/><stop offset="0.231" stop-color="#B03440"/><stop offset="0.277" stop-color="#C24E56"/><stop offset="0.354" stop-color="#D07A76"/><stop offset="0.431" stop-color="#C8968A"/><stop offset="0.508" stop-color="#A69184"/><stop offset="0.615" stop-color="#8E7A6C"/><stop offset="1.000" stop-color="#7E6856"/></linearGradient></defs>
+<rect x="290" y="150" width="760" height="26" rx="4" fill="url(#don)"/>
+
+<line x1="348.5" y1="145" x2="348.5" y2="150" stroke="#201010" stroke-opacity=".4"/>
+<text class="t small" x="348.5" y="142" text-anchor="middle">blue</text>
+<line x1="442.0" y1="152" x2="442.0" y2="174" stroke="#F7F3E4" stroke-width="1"/>
+<line x1="465.4" y1="129" x2="465.4" y2="150" stroke="#201010" stroke-opacity=".4"/>
+<text class="t small" x="465.4" y="126" text-anchor="middle">rare</text>
+<line x1="488.8" y1="152" x2="488.8" y2="174" stroke="#F7F3E4" stroke-width="1"/>
+<line x1="500.5" y1="145" x2="500.5" y2="150" stroke="#201010" stroke-opacity=".4"/>
+<text class="t small" x="500.5" y="142" text-anchor="middle">medium-rare</text>
+<line x1="535.5" y1="152" x2="535.5" y2="174" stroke="#F7F3E4" stroke-width="1"/>
+<line x1="558.9" y1="129" x2="558.9" y2="150" stroke="#201010" stroke-opacity=".4"/>
+<text class="t small" x="558.9" y="126" text-anchor="middle">medium</text>
+<line x1="605.7" y1="152" x2="605.7" y2="174" stroke="#F7F3E4" stroke-width="1"/>
+<line x1="634.9" y1="145" x2="634.9" y2="150" stroke="#201010" stroke-opacity=".4"/>
+<text class="t small" x="634.9" y="142" text-anchor="middle">medium-well</text>
+<line x1="675.8" y1="152" x2="675.8" y2="174" stroke="#F7F3E4" stroke-width="1"/>
+<line x1="716.8" y1="129" x2="716.8" y2="150" stroke="#201010" stroke-opacity=".4"/>
+<text class="t small" x="716.8" y="126" text-anchor="middle">well done</text>
+<text class="t lab" x="276" y="168" text-anchor="end">Meat, by doneness</text>
+<line x1="290.0" y1="180" x2="290.0" y2="706" stroke="#201010" stroke-opacity="0.08"/>
+<text class="t small" x="290.0" y="196" text-anchor="middle">35</text>
+<line x1="348.5" y1="180" x2="348.5" y2="706" stroke="#201010" stroke-opacity="0.18"/>
+<text class="t num" x="348.5" y="196" text-anchor="middle">40 °C</text>
+<line x1="406.9" y1="180" x2="406.9" y2="706" stroke="#201010" stroke-opacity="0.08"/>
+<text class="t small" x="406.9" y="196" text-anchor="middle">45</text>
+<line x1="465.4" y1="180" x2="465.4" y2="706" stroke="#201010" stroke-opacity="0.18"/>
+<text class="t num" x="465.4" y="196" text-anchor="middle">50 °C</text>
+<line x1="523.8" y1="180" x2="523.8" y2="706" stroke="#201010" stroke-opacity="0.08"/>
+<text class="t small" x="523.8" y="196" text-anchor="middle">55</text>
+<line x1="582.3" y1="180" x2="582.3" y2="706" stroke="#201010" stroke-opacity="0.18"/>
+<text class="t num" x="582.3" y="196" text-anchor="middle">60 °C</text>
+<line x1="640.8" y1="180" x2="640.8" y2="706" stroke="#201010" stroke-opacity="0.08"/>
+<text class="t small" x="640.8" y="196" text-anchor="middle">65</text>
+<line x1="699.2" y1="180" x2="699.2" y2="706" stroke="#201010" stroke-opacity="0.18"/>
+<text class="t num" x="699.2" y="196" text-anchor="middle">70 °C</text>
+<line x1="757.7" y1="180" x2="757.7" y2="706" stroke="#201010" stroke-opacity="0.08"/>
+<text class="t small" x="757.7" y="196" text-anchor="middle">75</text>
+<line x1="816.2" y1="180" x2="816.2" y2="706" stroke="#201010" stroke-opacity="0.18"/>
+<text class="t num" x="816.2" y="196" text-anchor="middle">80 °C</text>
+<line x1="874.6" y1="180" x2="874.6" y2="706" stroke="#201010" stroke-opacity="0.08"/>
+<text class="t small" x="874.6" y="196" text-anchor="middle">85</text>
+<line x1="933.1" y1="180" x2="933.1" y2="706" stroke="#201010" stroke-opacity="0.18"/>
+<text class="t num" x="933.1" y="196" text-anchor="middle">90 °C</text>
+<line x1="991.5" y1="180" x2="991.5" y2="706" stroke="#201010" stroke-opacity="0.08"/>
+<text class="t small" x="991.5" y="196" text-anchor="middle">95</text>
+<line x1="1050.0" y1="180" x2="1050.0" y2="706" stroke="#201010" stroke-opacity="0.18"/>
+<text class="t num" x="1050.0" y="196" text-anchor="middle">100 °C</text>
+<line class="saf" x1="523.8" y1="220" x2="523.8" y2="706" stroke-opacity="0.55"/>
+<line class="saf" x1="582.3" y1="220" x2="582.3" y2="706" stroke-opacity="0.55"/>
+<line class="saf" x1="617.4" y1="220" x2="617.4" y2="706" stroke-opacity="0.55"/>
+<line class="saf" x1="699.2" y1="220" x2="699.2" y2="706" stroke-opacity="0.55"/>
+<line class="saf" x1="710.9" y1="220" x2="710.9" y2="706" stroke-opacity="0.55"/>
+<line class="saf" x1="933.1" y1="220" x2="933.1" y2="706" stroke-opacity="0.55"/>
+<rect x="290" y="258" width="292.3" height="210" fill="#3E5A6B" fill-opacity="0.07"/>
+<text class="t small it halo" x="574.3" y="274" text-anchor="end">below 60 °C, fish is raw as far as parasites go: freeze wild fish first</text>
+<text class="t h2" x="50" y="276">Fish and seafood</text>
+<text class="t lab" x="276" y="308.0" text-anchor="end">Tuna</text>
+<rect x="290.0" y="297.0" width="116.9" height="12" rx="6" fill="#6E8BA0" fill-opacity="0.45"/>
+<circle cx="465.4" cy="303.0" r="8" fill="#3E5A6B"/>
+<text class="t small halo" x="479.4" y="307.0">50 °C</text>
+<text class="t lab" x="276" y="338.0" text-anchor="end">Salmon, trout, char</text>
+<rect x="348.5" y="327.0" width="58.5" height="12" rx="6" fill="#6E8BA0" fill-opacity="0.45"/>
+<rect x="418.6" y="325.0" width="46.8" height="16" rx="8" fill="#3E5A6B"/>
+<text class="t small halo" x="479.4" y="337.0">46–50 °C</text>
+<text class="t lab" x="276" y="368.0" text-anchor="end">Scallops</text>
+<circle cx="406.9" cy="363.0" r="6" fill="#6E8BA0" fill-opacity="0.45"/>
+<rect x="442.0" y="355.0" width="46.8" height="16" rx="8" fill="#3E5A6B"/>
+<text class="t small halo" x="502.8" y="367.0">48–52 °C</text>
+<text class="t lab" x="276" y="398.0" text-anchor="end">Halibut, turbot</text>
+<rect x="406.9" y="387.0" width="35.1" height="12" rx="6" fill="#6E8BA0" fill-opacity="0.45"/>
+<rect x="465.4" y="385.0" width="46.8" height="16" rx="8" fill="#3E5A6B"/>
+<text class="t small halo" x="526.2" y="397.0">50–54 °C</text>
+<text class="t lab" x="276" y="428.0" text-anchor="end">Cod and other white fish</text>
+<rect x="406.9" y="417.0" width="35.1" height="12" rx="6" fill="#6E8BA0" fill-opacity="0.45"/>
+<rect x="465.4" y="415.0" width="58.5" height="16" rx="8" fill="#3E5A6B"/>
+<text class="t small halo" x="537.8" y="427.0">50–55 °C</text>
+<text class="t lab" x="276" y="458.0" text-anchor="end">Prawns, lobster, crayfish</text>
+<rect x="523.8" y="445.0" width="58.5" height="16" rx="8" fill="#3E5A6B"/>
+<text class="t small halo" x="596.3" y="457.0">55–60 °C</text>
+<text class="t h2" x="50" y="504">Meat</text>
+<text class="t lab" x="276" y="536.0" text-anchor="end">Beef</text>
+<rect x="465.4" y="523.0" width="46.8" height="16" rx="8" fill="#B03440" stroke="#201010" stroke-width="0.6"/>
+<text class="t small halo" x="526.2" y="535.0">50–54 °C  whole, seared: safe at any doneness</text>
+<text class="t lab" x="276" y="566.0" text-anchor="end">Lamb, lean cuts</text>
+<rect x="547.2" y="553.0" width="35.1" height="16" rx="8" fill="#D07A76" stroke="#201010" stroke-width="0.6"/>
+<text class="t small halo" x="596.3" y="565.0">57–60 °C</text>
+<text class="t lab" x="276" y="596.0" text-anchor="end">Veal</text>
+<rect x="558.9" y="583.0" width="46.8" height="16" rx="8" fill="#D07A76" stroke="#201010" stroke-width="0.6"/>
+<text class="t small halo" x="619.7" y="595.0">58–62 °C</text>
+<text class="t lab" x="276" y="626.0" text-anchor="end">Pork, lean cuts</text>
+<rect x="617.4" y="613.0" width="23.4" height="16" rx="8" fill="#C8968A" stroke="#201010" stroke-width="0.6"/>
+<text class="t small halo" x="654.8" y="625.0">63–65 °C</text>
+<text class="t lab" x="276" y="656.0" text-anchor="end">Pork neck</text>
+<rect x="675.8" y="643.0" width="81.8" height="16" rx="8" fill="#C8968A" stroke="#201010" stroke-width="0.6"/>
+<text class="t small halo" x="771.7" y="655.0">68–75 °C</text>
+<text class="t lab" x="276" y="686.0" text-anchor="end">Braising cuts, any animal</text>
+<rect x="874.6" y="673.0" width="116.9" height="16" rx="8" fill="#7A4430" stroke="#201010" stroke-width="0.6"/>
+<text class="t small halo" x="864.6" y="685.0" text-anchor="end">85–95 °C,  done by texture: a fork, not a probe</text>
+<rect x="290" y="722" width="26" height="12" rx="6" fill="#6E8BA0" fill-opacity="0.45"/><text class="t small" x="324" y="732">translucent, silken</text>
+<rect x="470" y="721" width="26" height="14" rx="7" fill="#3E5A6B"/><text class="t small" x="504" y="732">just opaque, at its best</text>
+<text class="t small" x="690" y="732">Meat: at its best after the rest. Take it off a few degrees earlier.</text>
+<circle cx="523.8" cy="224" r="9" fill="#9E3A28"/><text class="t small" x="523.8" y="228" text-anchor="middle" style="fill:#F7F3E4;font-weight:bold">1</text>
+<circle cx="582.3" cy="224" r="9" fill="#9E3A28"/><text class="t small" x="582.3" y="228" text-anchor="middle" style="fill:#F7F3E4;font-weight:bold">2</text>
+<circle cx="617.4" cy="224" r="9" fill="#9E3A28"/><text class="t small" x="617.4" y="228" text-anchor="middle" style="fill:#F7F3E4;font-weight:bold">3</text>
+<circle cx="691.2" cy="224" r="9" fill="#9E3A28"/><text class="t small" x="691.2" y="228" text-anchor="middle" style="fill:#F7F3E4;font-weight:bold">4</text>
+<circle cx="718.9" cy="224" r="9" fill="#9E3A28"/><text class="t small" x="718.9" y="228" text-anchor="middle" style="fill:#F7F3E4;font-weight:bold">5</text>
+<circle cx="933.1" cy="224" r="9" fill="#9E3A28"/><text class="t small" x="933.1" y="228" text-anchor="middle" style="fill:#F7F3E4;font-weight:bold">6</text>
+<text class="t h2" x="50" y="776">Safety</text>
+<circle cx="299" cy="768" r="9" fill="#9E3A28"/><text class="t small" x="299" y="772" text-anchor="middle" style="fill:#F7F3E4;font-weight:bold">1</text>
+<text class="t lab" x="316" y="772"><tspan style="fill:#9E3A28">55 °C</tspan>  <tspan class="small">held hot, or in a bath for hours: never below this</tspan></text>
+<circle cx="299" cy="796" r="9" fill="#9E3A28"/><text class="t small" x="299" y="800" text-anchor="middle" style="fill:#F7F3E4;font-weight:bold">2</text>
+<text class="t lab" x="316" y="800"><tspan style="fill:#9E3A28">60 °C</tspan>  <tspan class="small">fish parasites dead after a minute; hot food held here</tspan></text>
+<circle cx="299" cy="824" r="9" fill="#9E3A28"/><text class="t small" x="299" y="828" text-anchor="middle" style="fill:#F7F3E4;font-weight:bold">3</text>
+<text class="t lab" x="316" y="828"><tspan style="fill:#9E3A28">63 °C</tspan>  <tspan class="small">whole pork, with a 3-minute rest; beef, veal and lamb offal</tspan></text>
+<circle cx="689" cy="768" r="9" fill="#9E3A28"/><text class="t small" x="689" y="772" text-anchor="middle" style="fill:#F7F3E4;font-weight:bold">4</text>
+<text class="t lab" x="706" y="772"><tspan style="fill:#9E3A28">70 °C for 2 minutes</tspan>  <tspan class="small">Table A: mince, liver, hare, untested boar</tspan></text>
+<circle cx="689" cy="796" r="9" fill="#9E3A28"/><text class="t small" x="689" y="800" text-anchor="middle" style="fill:#F7F3E4;font-weight:bold">5</text>
+<text class="t lab" x="706" y="800"><tspan style="fill:#9E3A28">71 °C, held 5 minutes</tspan>  <tspan class="small">the pig’s offal; reaching it is not enough</tspan></text>
+<circle cx="689" cy="824" r="9" fill="#9E3A28"/><text class="t small" x="689" y="828" text-anchor="middle" style="fill:#F7F3E4;font-weight:bold">6</text>
+<text class="t lab" x="706" y="828"><tspan style="fill:#9E3A28">90 °C for 90 seconds</tspan>  <tspan class="small">bivalves, by the industry’s rule</tspan></text>
+<text class="t small" x="50" y="882">All core temperatures, from the tables in this appendix. A hold counts from the moment the core arrives; the tables give the full times.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNTE2MjUwMi1mZjI2LTRmNjYtOGE1Zi0yYWVkNzdhOGZkYzgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaC5gjkZpnLXk4h4ebC23hIsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkYmE4M2UyZS0yOWYxLTRlYjktYmI0My0zMTJlMGQ4ZjE5NTJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoFcaDAO7qGaFAqsRZ5WDlWwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggemKotr1moT+mHHq4gCWy61y75S8c9r/zFv8OxHzZvGmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBGwNWbBmQmTOw9sWIAbK7cAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHbY2RI7CHJ/SI2w80QmYm/FxNcuFCZUlEDewP3FtV4aZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTICZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE1MTYyNTAyLWZmMjYtNGY2Ni04YTVmLTJhZWQ3N2E4ZmRjOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM2ZWVkOGE3LWY5MGYtNGMxZi04YWMzLWY2OWJiOGYwOTdkZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB6Yqi2vWahP6YceriAJbLrXLvlLxz2v/MW/w7EfNm8aaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg4X8Q1cOwuOP9OjKVdxLQqb02DGfdYdT+FdV5SasViPGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggR+cZ/15cgh79/YYl21Qe+XaIX5ZoGjLTDjj1gTjSeC50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEApwBJGdQSME9eWmjHomgXf1w+fA9u2/SWx0IH6ZpmEOhfRti3g6DXmQDRLTyQxo2inu3If3J4pHeBap4zixhk=</c2pa:manifest></metadata></svg>

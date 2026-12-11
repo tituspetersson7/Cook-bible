@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1060" width="1100" height="1060" xmlns:c2pa="http://c2pa.org/manifest">
+<style>.bg{fill:#F0F0E0}.t{font-family:Georgia,serif;fill:#201010}.h1{font-size:28px}.sub{font-size:14px;fill:#4A3A32}.c{font-size:13px;font-weight:600}.ax{font-size:16px}.num{font-size:15px}</style>
+<rect class="bg" width="1100" height="1060"/>
+<text class="t h1" x="40" y="48">The families, by the ratings</text>
+<text class="t sub" x="40" y="72">Every rated cut, placed by its own tenderness and collagen. Each name is coloured by its family; the shading shows where each family usually sits.</text>
+<text class="t num" x="252.0" y="916" text-anchor="middle">1</text>
+<text class="t num" x="436.0" y="916" text-anchor="middle">2</text>
+<text class="t num" x="620.0" y="916" text-anchor="middle">3</text>
+<text class="t num" x="804.0" y="916" text-anchor="middle">4</text>
+<text class="t num" x="988.0" y="916" text-anchor="middle">5</text>
+<text class="t num" x="146" y="820.0" text-anchor="end">1</text>
+<text class="t num" x="146" y="662.0" text-anchor="end">2</text>
+<text class="t num" x="146" y="504.0" text-anchor="end">3</text>
+<text class="t num" x="146" y="346.0" text-anchor="end">4</text>
+<text class="t num" x="146" y="188.0" text-anchor="end">5</text>
+<text class="t ax" x="620.0" y="940" text-anchor="middle">Tenderness</text>
+<text class="t sub" x="160" y="940">tough</text><text class="t sub" x="1080" y="940" text-anchor="end">tender</text>
+<text class="t ax" x="110" y="499.0" text-anchor="middle" transform="rotate(-90 110 499.0)">Collagen</text>
+<text class="t sub" x="110" y="894" text-anchor="start" transform="rotate(-90 110 894)">little</text>
+<text class="t sub" x="110" y="104" text-anchor="end" transform="rotate(-90 110 104)">much</text>
+<rect x="160" y="736" width="184" height="158" fill="#9E3A28" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="160" y="578" width="184" height="158" fill="#9E3A28" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="160" y="420" width="184" height="158" fill="#2F4A5C" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="160" y="262" width="184" height="158" fill="#2F4A5C" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="160" y="104" width="184" height="158" fill="#2F4A5C" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="344" y="736" width="184" height="158" fill="#9E3A28" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="344" y="578" width="184" height="158" fill="#9E3A28" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="344" y="420" width="184" height="158" fill="#2F4A5C" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="344" y="262" width="184" height="158" fill="#2F4A5C" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="344" y="104" width="184" height="158" fill="#2F4A5C" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="528" y="736" width="184" height="158" fill="#CFC9B6" fill-opacity="0.55" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="528" y="578" width="184" height="158" fill="#CFC9B6" fill-opacity="0.55" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="528" y="420" width="184" height="158" fill="#CFC9B6" fill-opacity="0.55" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="528" y="262" width="184" height="158" fill="#CFC9B6" fill-opacity="0.55" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="528" y="104" width="184" height="158" fill="#CFC9B6" fill-opacity="0.55" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="712" y="736" width="184" height="158" fill="#5E6B2C" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="712" y="578" width="184" height="158" fill="#5E6B2C" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="712" y="420" width="184" height="158" fill="#A8621E" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="712" y="262" width="184" height="158" fill="#A8621E" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="712" y="104" width="184" height="158" fill="#A8621E" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="896" y="736" width="184" height="158" fill="#5E6B2C" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="896" y="578" width="184" height="158" fill="#5E6B2C" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="896" y="420" width="184" height="158" fill="#A8621E" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="896" y="262" width="184" height="158" fill="#A8621E" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<rect x="896" y="104" width="184" height="158" fill="#A8621E" fill-opacity="0.2" stroke="#201010" stroke-opacity="0.15"/>
+<text class="t c" x="904" y="756" style="fill:#5E6B2C" font-weight="600">Beef fillet</text>
+<text class="t c" x="904" y="771" style="fill:#5E6B2C" font-weight="600">Veal fillet</text>
+<text class="t c" x="904" y="786" style="fill:#9E3A28" font-weight="600">Pork tenderloin</text>
+<text class="t c" x="904" y="801" style="fill:#5E6B2C" font-weight="600">Lamb fillet</text>
+<text class="t c" x="904" y="816" style="fill:#5E6B2C" font-weight="600">Chicken tenderloin</text>
+<text class="t c" x="168" y="124" style="fill:#2F4A5C" font-weight="600">Beef shin</text>
+<text class="t c" x="168" y="139" style="fill:#2F4A5C" font-weight="600">Ox cheek</text>
+<text class="t c" x="168" y="154" style="fill:#2F4A5C" font-weight="600">Oxtail</text>
+<text class="t c" x="168" y="169" style="fill:#2F4A5C" font-weight="600">Veal shank</text>
+<text class="t c" x="168" y="184" style="fill:#2F4A5C" font-weight="600">Pork cheek</text>
+<text class="t c" x="168" y="199" style="fill:#2F4A5C" font-weight="600">Pork knuckle</text>
+<text class="t c" x="168" y="214" style="fill:#2F4A5C" font-weight="600">Lamb shank</text>
+<text class="t c" x="168" y="229" style="fill:#2F4A5C" font-weight="600">Goose leg</text>
+<text class="t c" x="352" y="282" style="fill:#2F4A5C" font-weight="600">Beef short ribs</text>
+<text class="t c" x="352" y="297" style="fill:#2F4A5C" font-weight="600">Pork ribs</text>
+<text class="t c" x="352" y="312" style="fill:#2F4A5C" font-weight="600">Pork shoulder</text>
+<text class="t c" x="352" y="327" style="fill:#2F4A5C" font-weight="600">Lamb breast</text>
+<text class="t c" x="352" y="342" style="fill:#2F4A5C" font-weight="600">Lamb stewing pieces</text>
+<text class="t c" x="352" y="357" style="fill:#2F4A5C" font-weight="600">Duck leg</text>
+<text class="t c" x="352" y="372" style="fill:#2F4A5C" font-weight="600">Turkey leg</text>
+<text class="t c" x="168" y="282" style="fill:#2F4A5C" font-weight="600">Brisket</text>
+<text class="t c" x="352" y="440" style="fill:#2F4A5C" font-weight="600">Chuck</text>
+<text class="t c" x="352" y="455" style="fill:#A8621E" font-weight="600">Silverside</text>
+<text class="t c" x="352" y="470" style="fill:#A8621E" font-weight="600">Thick flank</text>
+<text class="t c" x="536" y="598" style="fill:#A8621E" font-weight="600">Flank steak</text>
+<text class="t c" x="536" y="613" style="fill:#5E6B2C" font-weight="600">Rump</text>
+<text class="t c" x="536" y="628" style="fill:#A8621E" font-weight="600">Leg of pork</text>
+<text class="t c" x="536" y="643" style="fill:#5E6B2C" font-weight="600">Goose breast</text>
+<text class="t c" x="720" y="598" style="fill:#5E6B2C" font-weight="600">Ribeye</text>
+<text class="t c" x="720" y="613" style="fill:#A8621E" font-weight="600">Veal roast</text>
+<text class="t c" x="720" y="628" style="fill:#A8621E" font-weight="600">Leg of lamb</text>
+<text class="t c" x="720" y="643" style="fill:#A8621E" font-weight="600">Chicken thigh</text>
+<text class="t c" x="720" y="756" style="fill:#5E6B2C" font-weight="600">Sirloin</text>
+<text class="t c" x="720" y="771" style="fill:#5E6B2C" font-weight="600">Rack of lamb</text>
+<text class="t c" x="720" y="786" style="fill:#5E6B2C" font-weight="600">Chicken breast</text>
+<text class="t c" x="720" y="801" style="fill:#5E6B2C" font-weight="600">Duck breast</text>
+<text class="t c" x="536" y="756" style="fill:#9E3A28" font-weight="600">Topside</text>
+<text class="t c" x="536" y="771" style="fill:#9E3A28" font-weight="600">Pork chop</text>
+<text class="t c" x="536" y="786" style="fill:#9E3A28" font-weight="600">Turkey breast</text>
+<text class="t c" x="536" y="282" style="fill:#A8621E" font-weight="600">Pork belly</text>
+<text class="t c" x="536" y="297" style="fill:#A8621E" font-weight="600">Chicken drumstick</text>
+<text class="t c" x="536" y="312" style="fill:#A8621E" font-weight="600">Chicken wings</text>
+<text class="t c" x="536" y="440" style="fill:#A8621E" font-weight="600">Pork neck</text>
+<text class="t c" x="536" y="455" style="fill:#A8621E" font-weight="600">Lamb shoulder</text>
+<text class="t c" x="352" y="124" style="fill:#2F4A5C" font-weight="600">Lamb neck</text>
+<rect x="150" y="967" width="14" height="14" fill="#5E6B2C"/><text class="t ax" x="170" y="979">easy</text>
+<rect x="320" y="967" width="14" height="14" fill="#A8621E"/><text class="t ax" x="340" y="979">flexible</text>
+<rect x="490" y="967" width="14" height="14" fill="#9E3A28"/><text class="t ax" x="510" y="979">trap</text>
+<rect x="660" y="967" width="14" height="14" fill="#2F4A5C"/><text class="t ax" x="680" y="979">braising</text>
+<text class="t sub" x="150" y="1008">The shading is where the ratings alone would place a family; the colour of a name is the family the cut is cooked as. Where they differ, the family wins.</text>
+<text class="t sub" x="150" y="1028">Game, goat and the other domestic animals are not shown: each is rated part by part on its own cards.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5YjFkMGJmYS02YjBkLTQwZjItYjVkMy03N2RiODkwMjljM2QAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCRu7uG6i2586LA2NavfQdgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4YmI5YzdjYS0wMjk3LTQwYmUtOThjOS1lYjUwNTFiMWEzYjNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoO8wb8Ag4HPl+0VaHs5BytwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgge+MtH4nHCK1+/qVNM1SsyZkUfqEwMK0svhEnutFyupSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJU4dKkK4QSg6wTIo7NdTy8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJ54IpQ4gmA5js8g3V1no7ywXZ5aVDUjQyR+yRSYva0LZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSYcZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjliMWQwYmZhLTZiMGQtNDBmMi1iNWQzLTc3ZGI4OTAyOWMzZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjljOWUyYmRlLTZlNmMtNGFiZS1iOGY4LTYwZGViNjc1ZDQ3ZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB74y0ficcIrX7+pU0zVKzJmRR+oTAwrSy+ESe60XK6lKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggwLaui7aIF+kcrkkMP+oL5e0JjZDAMap+qjdh+ohwTxeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggFoCGfBSh7kMuVg4UQvRsvJSReJEWncwldiFjv8qmQjd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHoywiXNXjB9iLH3hneGZtoq+WCvAUuqK14aXcQQxRmxSJwWhsyTK+Wx4uRbKk3Nw88NlR6GVQVxNfbsW1hqboI=</c2pa:manifest></metadata></svg>
