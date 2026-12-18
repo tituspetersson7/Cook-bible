@@ -75,7 +75,7 @@ Two days, for the fresh sausage.
 6. **Stuff** into soaked, rinsed hog casings, firmly and evenly; prick any air out with a pin; tie links of 20–40 cm.
 7. **Rest** in the cold for a day, so that the flavours settle.
 8. **Cook.** Lay the sausages on a tray, not touching, prick them, and put a little water in the tray. Bake at 160–170 °C for 30–40 minutes, turning once, until browned and cooked through. Or fry gently, covered.
-9. **Serve** with steamed cabbage, potatoes crushed with fried onion, mustard, pickles and bread.
+9. **Serve** with braised cabbage, potatoes crushed with fried onion, mustard, pickles and bread.
 
 ## Safety
 

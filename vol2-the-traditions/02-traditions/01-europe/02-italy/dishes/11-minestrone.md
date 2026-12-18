@@ -13,6 +13,8 @@ status: done
 # Minestrone
 *The "big soup": a thick, slow-cooked soup of whatever vegetables the season has, with beans and a handful of pasta or rice. Cooked until soft, thick and sweet, never kept crisp.*
 
+![Minestrone of potato, white cabbage and tomato, flavoured with caraway and finished with raw olive oil and grated cheese](../img/minestrone-01-plated.jpg)
+
 **Lineage:** the *minestra*, a soup of vegetables and pulses, is the oldest Italian first course and was the daily meal of most Italians for centuries. *Minestrone* is its augmented, "bigger" form. It has no fixed recipe, because it is made from what is in the garden: in spring, peas and young beans; in summer, courgette and tomato; in winter, cabbage and dried beans. The country divides it roughly by its starch and its fat. In the south, the soups lean on tomato, garlic and olive oil. The centre fortifies them with beans. The north puts in rice more often than pasta, and starts in butter or pork fat as often as in oil. Every region and nearly every household has its own. Minestrone teaches a method, not a list of ingredients.
 
 **Components:**

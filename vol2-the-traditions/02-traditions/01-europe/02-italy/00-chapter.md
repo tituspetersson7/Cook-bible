@@ -148,16 +148,7 @@ The opening of the meal: cold, quick, and mostly not cooked at all. The work is 
 
 One idea grown in four directions: a wheat dough fermented slowly and baked hot. What parts them is the water, the fat, the thickness and the heat of the oven. The dough, with the formula and the method for each, is one card in Volume I (→ `components/doughs-coatings/pizza-dough`).
 
-```
-            pizza dough
- ┌───────────┼───────────────┬──────────────┐
-napoletana  romana tonda   al taglio    (unleavened)
- soft, wet   thin, rolled   wet, tray      │
- hot, 90 s   oil, crisp     cold ferment   │
-                             │             │
-                       focaccia genovese   focaccia di Recco
-                       (more oil, brine)   (two sheets, cheese)
-```
+![Pizza dough and its four directions: napoletana, romana tonda, al taglio and the unleavened focaccia di Recco, with focaccia genovese grown from al taglio](img/italy-02-dough.svg)
 
 | Dish | Dough | The idea |
 |---|---|---|
@@ -186,18 +177,7 @@ Each dish below is built from parts taught in Volume I (the pasta, the sauce, it
 
 **Rome: one family, four dishes.** The four great pastas of Rome are one idea grown by addition. Learn the first and you hold the key to the rest.
 
-```
-                cacio e pepe
-         pecorino · pepper · starch water
-                      │
-                + guanciale
-                      │
-                   gricia
-                 ┌────┴────┐
-            + egg yolk   + tomato
-                 │         │
-             carbonara  amatriciana
-```
+![The four pastas of Rome, each grown from the one before: cacio e pepe, gricia, carbonara and amatriciana](img/italy-03-rome.svg)
 
 | Dish | Sauce (Volume I) | Shapes |
 |---|---|---|
@@ -210,24 +190,9 @@ Each dish below is built from parts taught in Volume I (the pasta, the sauce, it
 
 **Naples and the south: oil, tomato and the sea,** on dried pasta. Two bases carry most of it, and each grows by addition, like the Roman family.
 
-```
-        aglio, olio e peperoncino
-     oil · garlic · chilli · starch water
-          ┌───────────┴───────────┐
-      + clams, wine        + turnip tops, anchovy
-          │                       │
-     alle vongole        orecchiette con le cime di rapa
+![Aglio, olio e peperoncino, and what is added to it for alle vongole and orecchiette con le cime di rapa](img/italy-04-aglio-olio.svg)
 
-
-               al pomodoro
-       tomato · oil · garlic or onion · basil
-       ┌──────────────┼───────────────────┐
- + more garlic,   + olives, capers,   + fried aubergine,
-   chilli           anchovy             ricotta salata
-       │              │                   │
-  arrabbiata      puttanesca          alla Norma
-   (Rome)
-```
+![Al pomodoro, and what is added to it for arrabbiata, puttanesca and alla Norma](img/italy-05-pomodoro.svg)
 
 | Dish | Sauce (Volume I) | Shapes |
 |---|---|---|
@@ -252,15 +217,7 @@ Each dish below is built from parts taught in Volume I (the pasta, the sauce, it
 
 The *primo* that is not pasta. Risotto is a method, learnt once in Volume I; each dish below is a flavour set on it. What is left over is fried.
 
-```
-        risotto (method)
-      ┌─────┴──────┐
- alla milanese   ai funghi
-      │
-  cold, set leftover rice
-      │
-   arancini (and supplì)
-```
+![Risotto as a method: alla milanese and ai funghi, and arancini from the leftover rice](img/italy-06-risotto.svg)
 
 | Dish | Built from (Volume I) | The idea |
 |---|---|---|

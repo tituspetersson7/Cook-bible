@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 1080 1120"
+   width="1080"
+   height="1120"
+   version="1.1"
+   id="svg57"
+   sodipodi:docname="hungary-01-year.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:c2pa="http://c2pa.org/manifest">
+  <defs
+     id="defs57" />
+  <sodipodi:namedview
+     id="namedview57"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.0482143"
+     inkscape:cx="540.44293"
+     inkscape:cy="560"
+     inkscape:window-width="2560"
+     inkscape:window-height="1476"
+     inkscape:window-x="-12"
+     inkscape:window-y="-12"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer-pig-killing" />
+  <title
+     id="title1">The Hungarian year</title>
+  <style
+     id="style1">.bg{fill:#F0F0E0}.winter{fill:#2F4A5C}.spring{fill:#5E6B2C}.summer{fill:#9E3A28}.autumn{fill:#B07030}.cut{fill:none;stroke:#F5EBD0;stroke-width:3.5;stroke-linejoin:round}.outline{fill:none;stroke:#201010;stroke-width:3;stroke-linejoin:round}.span{fill:none;stroke:#201010;stroke-width:8;stroke-linecap:round}.dot{fill:#201010}.leader{fill:none;stroke:#201010;stroke-width:1.5}.t{font-family:Georgia,&quot;Libre Baskerville&quot;,serif}.title{font-size:30px;font-weight:bold;fill:#201010}.month{font-size:17px;fill:#F5EBD0}.label{font-size:19px;fill:#201010}.small{font-size:15px;fill:#201010}.centre{font-size:18px;fill:#201010}.note{font-size:14px;font-style:italic;fill:#201010}</style>
+  <rect
+     class="bg"
+     width="1080"
+     height="1120"
+     id="rect1" />
+  <text
+     class="t title"
+     x="40"
+     y="70"
+     id="text1">The Hungarian year</text>
+  <g
+     id="layer-months"
+     inkscape:groupmode="layer"
+     inkscape:label="months">
+    <path
+       class="winter"
+       d="M540.0,318.0 A282,282 0 0 1 681.0,355.8 L642.5,422.5 A205,205 0 0 0 540.0,395.0 Z"
+       id="path1" />
+    <path
+       class="winter"
+       d="M681.0,355.8 A282,282 0 0 1 784.2,459.0 L717.5,497.5 A205,205 0 0 0 642.5,422.5 Z"
+       id="path2" />
+    <path
+       class="spring"
+       d="M784.2,459.0 A282,282 0 0 1 822.0,600.0 L745.0,600.0 A205,205 0 0 0 717.5,497.5 Z"
+       id="path3" />
+    <path
+       class="spring"
+       d="M822.0,600.0 A282,282 0 0 1 784.2,741.0 L717.5,702.5 A205,205 0 0 0 745.0,600.0 Z"
+       id="path4" />
+    <path
+       class="spring"
+       d="M784.2,741.0 A282,282 0 0 1 681.0,844.2 L642.5,777.5 A205,205 0 0 0 717.5,702.5 Z"
+       id="path5" />
+    <path
+       class="summer"
+       d="M681.0,844.2 A282,282 0 0 1 540.0,882.0 L540.0,805.0 A205,205 0 0 0 642.5,777.5 Z"
+       id="path6" />
+    <path
+       class="summer"
+       d="M540.0,882.0 A282,282 0 0 1 399.0,844.2 L437.5,777.5 A205,205 0 0 0 540.0,805.0 Z"
+       id="path7" />
+    <path
+       class="summer"
+       d="M399.0,844.2 A282,282 0 0 1 295.8,741.0 L362.5,702.5 A205,205 0 0 0 437.5,777.5 Z"
+       id="path8" />
+    <path
+       class="autumn"
+       d="M295.8,741.0 A282,282 0 0 1 258.0,600.0 L335.0,600.0 A205,205 0 0 0 362.5,702.5 Z"
+       id="path9" />
+    <path
+       class="autumn"
+       d="M258.0,600.0 A282,282 0 0 1 295.8,459.0 L362.5,497.5 A205,205 0 0 0 335.0,600.0 Z"
+       id="path10" />
+    <path
+       class="autumn"
+       d="M295.8,459.0 A282,282 0 0 1 399.0,355.8 L437.5,422.5 A205,205 0 0 0 362.5,497.5 Z"
+       id="path11" />
+    <path
+       class="winter"
+       d="M399.0,355.8 A282,282 0 0 1 540.0,318.0 L540.0,395.0 A205,205 0 0 0 437.5,422.5 Z"
+       id="path12" />
+    <line
+       class="cut"
+       x1="540.0"
+       y1="395.0"
+       x2="540.0"
+       y2="318.0"
+       id="line12" />
+    <line
+       class="cut"
+       x1="642.5"
+       y1="422.5"
+       x2="681.0"
+       y2="355.8"
+       id="line13" />
+    <line
+       class="cut"
+       x1="717.5"
+       y1="497.5"
+       x2="784.2"
+       y2="459.0"
+       id="line14" />
+    <line
+       class="cut"
+       x1="745.0"
+       y1="600.0"
+       x2="822.0"
+       y2="600.0"
+       id="line15" />
+    <line
+       class="cut"
+       x1="717.5"
+       y1="702.5"
+       x2="784.2"
+       y2="741.0"
+       id="line16" />
+    <line
+       class="cut"
+       x1="642.5"
+       y1="777.5"
+       x2="681.0"
+       y2="844.2"
+       id="line17" />
+    <line
+       class="cut"
+       x1="540.0"
+       y1="805.0"
+       x2="540.0"
+       y2="882.0"
+       id="line18" />
+    <line
+       class="cut"
+       x1="437.5"
+       y1="777.5"
+       x2="399.0"
+       y2="844.2"
+       id="line19" />
+    <line
+       class="cut"
+       x1="362.5"
+       y1="702.5"
+       x2="295.8"
+       y2="741.0"
+       id="line20" />
+    <line
+       class="cut"
+       x1="335.0"
+       y1="600.0"
+       x2="258.0"
+       y2="600.0"
+       id="line21" />
+    <line
+       class="cut"
+       x1="362.5"
+       y1="497.5"
+       x2="295.8"
+       y2="459.0"
+       id="line22" />
+    <line
+       class="cut"
+       x1="437.5"
+       y1="422.5"
+       x2="399.0"
+       y2="355.8"
+       id="line23" />
+    <text
+       class="t month"
+       x="603.0"
+       y="364.8"
+       text-anchor="middle"
+       dominant-baseline="central"
+       transform="rotate(15.0 603.0 364.8)"
+       id="text23">January</text>
+    <text
+       class="t month"
+       x="712.2"
+       y="427.8"
+       text-anchor="middle"
+       dominant-baseline="central"
+       transform="rotate(45.0 712.2 427.8)"
+       id="text24">February</text>
+    <text
+       class="t month"
+       x="775.2"
+       y="537.0"
+       text-anchor="middle"
+       dominant-baseline="central"
+       transform="rotate(75.0 775.2 537.0)"
+       id="text25">March</text>
+    <text
+       class="t month"
+       x="775.2"
+       y="663.0"
+       text-anchor="middle"
+       dominant-baseline="central"
+       transform="rotate(-75.0 775.2 663.0)"
+       id="text26">April</text>
+    <text
+       class="t month"
+       x="712.2"
+       y="772.2"
+       text-anchor="middle"
+       dominant-baseline="central"
+       transform="rotate(-45.0 712.2 772.2)"
+       id="text27">May</text>
+    <text
+       class="t month"
+       x="603.0"
+       y="835.2"
+       text-anchor="middle"
+       dominant-baseline="central"
+       transform="rotate(-15.0 603.0 835.2)"
+       id="text28">June</text>
+    <text
+       class="t month"
+       x="477.0"
+       y="835.2"
+       text-anchor="middle"
+       dominant-baseline="central"
+       transform="rotate(15.0 477.0 835.2)"
+       id="text29">July</text>
+    <text
+       class="t month"
+       x="367.8"
+       y="772.2"
+       text-anchor="middle"
+       dominant-baseline="central"
+       transform="rotate(45.0 367.8 772.2)"
+       id="text30">August</text>
+    <text
+       class="t month"
+       x="304.8"
+       y="663.0"
+       text-anchor="middle"
+       dominant-baseline="central"
+       transform="rotate(75.0 304.8 663.0)"
+       id="text31">September</text>
+    <text
+       class="t month"
+       x="304.8"
+       y="537.0"
+       text-anchor="middle"
+       dominant-baseline="central"
+       transform="rotate(285.0 304.8 537.0)"
+       id="text32">October</text>
+    <text
+       class="t month"
+       x="367.8"
+       y="427.8"
+       text-anchor="middle"
+       dominant-baseline="central"
+       transform="rotate(315.0 367.8 427.8)"
+       id="text33">November</text>
+    <text
+       class="t month"
+       x="477.0"
+       y="364.8"
+       text-anchor="middle"
+       dominant-baseline="central"
+       transform="rotate(345.0 477.0 364.8)"
+       id="text34">December</text>
+    <circle
+       class="outline"
+       cx="540"
+       cy="600"
+       r="282"
+       id="circle34" />
+    <circle
+       class="outline"
+       cx="540"
+       cy="600"
+       r="205"
+       id="circle35" />
+  </g>
+  <g
+     id="layer-centre"
+     inkscape:groupmode="layer"
+     inkscape:label="all year">
+    <text
+       class="t label"
+       x="540"
+       y="570"
+       text-anchor="middle"
+       id="text35">All year</text>
+    <text
+       class="t centre"
+       x="540"
+       y="604"
+       text-anchor="middle"
+       id="text36">húsleves on Sunday;</text>
+    <text
+       class="t centre"
+       x="540"
+       y="630"
+       text-anchor="middle"
+       id="text37">pörkölt and főzelék</text>
+    <text
+       class="t centre"
+       x="540"
+       y="656"
+       text-anchor="middle"
+       id="text38">through the week</text>
+  </g>
+  <g
+     id="layer-pig-killing"
+     inkscape:groupmode="layer"
+     inkscape:label="pig-killing">
+    <path
+       class="span"
+       d="M390.0,340.2 A300,300 0 0 1 799.8,450.0"
+       id="path38" />
+    <path
+       class="leader"
+       d="M 426.6109,308.12981 307.36627,246.86201"
+       id="path39"
+       sodipodi:nodetypes="cc" />
+    <text
+       class="t label"
+       x="163.67973"
+       y="249.04599"
+       text-anchor="start"
+       id="text39">The pig-killing</text>
+    <text
+       class="t small"
+       x="163.67973"
+       y="270.04599"
+       text-anchor="start"
+       id="text40">hurka, kolbász, szalonna</text>
+  </g>
+  <g
+     id="layer-toltott-kaposzta"
+     inkscape:groupmode="layer"
+     inkscape:label="toltott-kaposzta">
+    <path
+       class="span"
+       d="M457.7,292.8 A318,318 0 0 1 622.3,292.8"
+       id="path40" />
+    <path
+       class="leader"
+       d="M540.0,274.0 L540.0,236.0"
+       id="path41" />
+    <text
+       class="t label"
+       x="540"
+       y="190"
+       text-anchor="middle"
+       id="text41">Töltött káposzta</text>
+    <text
+       class="t small"
+       x="540"
+       y="211"
+       text-anchor="middle"
+       id="text42">Christmas and New Year</text>
+  </g>
+  <g
+     id="layer-halaszle"
+     inkscape:groupmode="layer"
+     inkscape:label="halaszle">
+    <circle
+       class="dot"
+       cx="494.4"
+       cy="267.1"
+       r="7"
+       id="circle42" />
+    <path
+       class="leader"
+       d="M 493.3,259.2 392.9063,200.11584"
+       id="path42"
+       sodipodi:nodetypes="cc" />
+    <text
+       class="t label"
+       x="382.04428"
+       y="187.98978"
+       text-anchor="end"
+       id="text43">Halászlé</text>
+    <text
+       class="t small"
+       x="382.04428"
+       y="208.98978"
+       text-anchor="end"
+       id="text44">Christmas Eve</text>
+  </g>
+  <g
+     id="layer-easter"
+     inkscape:groupmode="layer"
+     inkscape:label="easter">
+    <path
+       class="span"
+       d="M836.3,553.1 A300,300 0 0 1 814.1,722.0"
+       id="path44" />
+    <path
+       class="leader"
+       d="M845.4,640.2 L872.0,644.0"
+       id="path45" />
+    <text
+       class="t label"
+       x="880"
+       y="650"
+       text-anchor="start"
+       id="text45">Easter</text>
+    <text
+       class="t small"
+       x="880"
+       y="671"
+       text-anchor="start"
+       id="text46">smoked ham and eggs</text>
+  </g>
+  <g
+     id="layer-peas"
+     inkscape:groupmode="layer"
+     inkscape:label="peas">
+    <path
+       class="span"
+       d="M815.4,759.0 A318,318 0 0 1 669.3,890.5"
+       id="path46" />
+    <path
+       class="leader"
+       d="M758.1,842.3 L872.0,854.0"
+       id="path47" />
+    <text
+       class="t label"
+       x="880"
+       y="860"
+       text-anchor="start"
+       id="text47">Főzelék</text>
+    <text
+       class="t small"
+       x="880"
+       y="881"
+       text-anchor="start"
+       id="text48">of new peas</text>
+  </g>
+  <g
+     id="layer-summer"
+     inkscape:groupmode="layer"
+     inkscape:label="summer">
+    <path
+       class="span"
+       d="M690.0,859.8 A300,300 0 0 1 280.2,750.0"
+       id="path48" />
+    <path
+       class="leader"
+       d="M635.2,892.9 L712.0,1004.0"
+       id="path49" />
+    <text
+       class="t label"
+       x="720"
+       y="1010"
+       text-anchor="start"
+       id="text49">Summer outdoors</text>
+    <text
+       class="t small"
+       x="720"
+       y="1031"
+       text-anchor="start"
+       id="text50">gulyás in the cauldron,</text>
+    <text
+       class="t small"
+       x="720"
+       y="1049"
+       text-anchor="start"
+       id="text51">lángos at Balaton</text>
+  </g>
+  <g
+     id="layer-meggyleves"
+     inkscape:groupmode="layer"
+     inkscape:label="meggyleves">
+    <path
+       class="span"
+       d="M606.1,911.1 A318,318 0 0 1 395.6,883.3"
+       id="path51" />
+    <path
+       class="leader"
+       d="M497.4,923.2 L470.0,1034.0"
+       id="path52" />
+    <text
+       class="t label"
+       x="470"
+       y="1060"
+       text-anchor="middle"
+       id="text52">Hideg meggyleves</text>
+    <text
+       class="t small"
+       x="470"
+       y="1081"
+       text-anchor="middle"
+       id="text53">sour cherries</text>
+  </g>
+  <g
+     id="layer-lecso"
+     inkscape:groupmode="layer"
+     inkscape:label="lecso">
+    <path
+       class="span"
+       d="M357.0,881.8 A336,336 0 0 1 204.0,600.0"
+       id="path53" />
+    <path
+       class="leader"
+       d="M237.7,764.1 L218.0,854.0"
+       id="path54" />
+    <text
+       class="t label"
+       x="210"
+       y="860"
+       text-anchor="end"
+       id="text54">Lecsó</text>
+    <text
+       class="t small"
+       x="210"
+       y="881"
+       text-anchor="end"
+       id="text55">peppers and tomatoes</text>
+  </g>
+  <g
+     id="layer-sauerkraut"
+     inkscape:groupmode="layer"
+     inkscape:label="sauerkraut">
+    <path
+       class="span"
+       d="M241.6,568.6 A300,300 0 0 1 376.6,348.4"
+       id="path55" />
+    <path
+       class="leader"
+       d="M277.4,439.1 L218.0,464.0"
+       id="path56" />
+    <text
+       class="t label"
+       x="210"
+       y="470"
+       text-anchor="end"
+       id="text56">Sauerkraut</text>
+    <text
+       class="t small"
+       x="210"
+       y="491"
+       text-anchor="end"
+       id="text57">set to sour</text>
+  </g>
+  <metadata
+     id="metadata57">
+    <c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5YmQ5NGVlMy1mYjliLTQ5NWMtOTdiNi1hMjA0OWEzNTJkZWYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaM6Fc92s5F5oxkpCjhkJumUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphYThjMDgxOC1iMTExLTQ4NzUtODU2Ny0zOTgwMWY0YjkyNmVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+b2znAL2M4gny+hp/Wqt6AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggs3ZyQPU7Gj0eaTfBs5xN03rJ825ToNN+U6WgI/XOeJCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGy2wChkXcAOGM7OtbmuKrIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIICJXK8XsXSxn8TSW1qha/dnuyT9UOL5oY6826IyPw66ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSI4Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjliZDk0ZWUzLWZiOWItNDk1Yy05N2I2LWEyMDQ5YTM1MmRlZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjE1ZDhiNGEwLTE0NWUtNGZhNy1iYTM1LTE0MGIwYTg0ZmU2YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCzdnJA9TsaPR5pN8GznE3TesnzblOg035TpaAj9c54kKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggX5kBtEvHY0Rqk5IYof/SrlYsfZOHsAMuuD3Ax+vGz2SiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggj0fwHv1MAizxVwKMKLAbzbsPyQW/yJui44QZ2rQnTLR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQONqY8CxdPrmW/mH6TqWg6Q6/oIJ52R9w/r+rAlMsq3/ZlFPJnWxlPhmrABw6RG8yZ0FHvgiuttehYFLMgFLLKk=</c2pa:manifest>
+  </metadata>
+</svg>
