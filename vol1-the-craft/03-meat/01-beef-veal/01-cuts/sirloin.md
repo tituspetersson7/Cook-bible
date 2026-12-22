@@ -1,7 +1,7 @@
 ---
 id: meat/beef-veal/cuts/sirloin
 title: Sirloin (striploin)
-names: {sv: ryggbiff, fr: faux-filet, contre-filet, de: Roastbeef, Lende, it: controfiletto, es: lomo bajo, us: "strip loin, New York strip"}
+names: {sv: ryggbiff, fr: "faux-filet, contre-filet", de: "Roastbeef, Lende", it: controfiletto, es: lomo bajo, us: "strip loin, New York strip"}
 type: cut
 animal: beef
 muscle: "the longissimus of the lower back, behind the ribs: a long, lightly worked muscle with a firm grain and a cap of fat"

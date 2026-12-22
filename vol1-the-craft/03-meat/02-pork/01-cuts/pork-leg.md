@@ -1,7 +1,7 @@
 ---
 id: meat/pork/cuts/pork-leg
 title: Leg of pork
-names: {sv: "skinka (färsk); fläskytterlår, fläskinnanlår", fr: jambon frais, cuisse de porc, de: Schweinekeule, it: coscia di maiale, es: pierna de cerdo}
+names: {sv: "skinka (färsk); fläskytterlår, fläskinnanlår", fr: "jambon frais, cuisse de porc", de: Schweinekeule, it: coscia di maiale, es: pierna de cerdo}
 type: cut
 animal: pork
 muscle: "the hind leg, from the hip to the knee: large, lean muscles working the leg, divided into topside, silverside, thick flank and rump as in beef"

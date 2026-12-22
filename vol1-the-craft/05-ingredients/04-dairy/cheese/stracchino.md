@@ -1,7 +1,7 @@
 ---
 id: ingredients/dairy/cheese/stracchino
 title: Stracchino and crescenza
-names: {it: stracchino, crescenza, sv: stracchino}
+names: {it: "stracchino, crescenza", sv: stracchino}
 type: ingredient
 contains: [milk]
 status: done

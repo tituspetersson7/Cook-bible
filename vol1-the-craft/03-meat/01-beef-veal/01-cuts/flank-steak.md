@@ -1,7 +1,7 @@
 ---
 id: meat/beef-veal/cuts/flank-steak
 title: Flank steak
-names: {sv: flankstek, fr: bavette de flanchet, de: Flanksteak, Dünnung, it: pancia, es: falda}
+names: {sv: flankstek, fr: bavette de flanchet, de: "Flanksteak, Dünnung", it: pancia, es: falda}
 type: cut
 animal: beef
 muscle: "the flat abdominal muscle below the loin: thin, lean, with long, coarse, strongly visible fibres"

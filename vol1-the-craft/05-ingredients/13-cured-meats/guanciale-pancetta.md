@@ -1,7 +1,7 @@
 ---
 id: ingredients/cured-meats/guanciale-pancetta
 title: Guanciale and pancetta
-names: {it: guanciale, pancetta}
+names: {it: "guanciale, pancetta"}
 type: ingredient
 status: done
 ---

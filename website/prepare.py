@@ -1,28 +1,17 @@
-"""Assemble the published part of the Cook Bible into a MkDocs source tree.
+"""What of the Cook Bible is published, and how its cards are read.
 
-What goes public is decided here, from the status in each card's front matter:
+website/build.py (the site) and website/stage.py (git) both import from here, so
+the site and the repository always follow the same rule:
 
 - Volume I, and the Volume II essays: a card is published when its status is "done".
-- Volume II traditions: a country is published as a whole, and only when every
-  card in its folder is "done". Until then none of its cards appear, not even the
-  finished ones.
+- Volume II traditions: a country goes live when its own chapter card (00-chapter.md)
+  is done; from then on every dish in the folder that is itself done goes with it.
 
-website/stage.py applies the same rule to decide what git gets to see.
-
-The book itself never changes shape for the website:
-
-- number prefixes are stripped from paths (01-methods -> methods); the order
-  they set is kept in the generated nav
-- a folder's 00- introduction becomes that folder's index page
-- cross-references (-> `id`) and (-> `id`, *Section*) become real links; a
-  reference to a card that is not published turns into plain text
-- only images that published cards use are copied
-
-Run from anywhere:  python website/prepare.py
+Nothing in the book changes shape for the website: number prefixes are stripped from
+the addresses (01-methods -> methods), and a folder's 00- introduction becomes that
+folder's own page.
 """
 import re
-import shutil
-import sys
 from pathlib import Path
 
 import yaml
@@ -37,7 +26,6 @@ IMAGE_EXT = {".svg", ".jpg", ".jpeg", ".png", ".webp", ".gif"}
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-OUT = HERE / "_docs"
 PREFIX = re.compile(r"^\d+-")
 FRONT = re.compile(r"^---\s*\n(.*?)\n---\s*\n", re.S)
 # (→ `id`)  (→ `id`, *Section*)  (→ `a`, `b`)  (→ `a`; `b`, *Section*)  (→ `a`, → `b`)
@@ -118,7 +106,7 @@ def normalize(body: str) -> str:
     """Make a card written for pandoc read the same in Python-Markdown.
 
     - a list straight after a paragraph gets its blank line (pandoc, and so the
-      printed book, runs such a list into the paragraph; MkDocs would too)
+      printed book, runs such a list into the paragraph; so would Python-Markdown)
     - nested lists are re-indented to four spaces a level (pandoc accepts two or
       three, Python-Markdown flattens them)
     """
@@ -189,160 +177,3 @@ def out_path(src: Path) -> Path:
     if name.endswith(".md"):
         name = "index.md" if name.startswith("00-") else strip(name)
     return Path(VOLUMES[vol][0], *parts, name)
-
-
-def fix_path(m):
-    """Relative links inside a card (images, mostly) follow the renamed folders."""
-    target = m.group(2)
-    if re.match(r"^[a-z]+:|^/", target):
-        return m.group(0)
-    parts = target.split("/")
-    folders = [p if p in (".", "..") else strip(p) for p in parts[:-1]]
-    last = parts[-1]
-    if last.endswith(".md"):
-        last = "index.md" if last.startswith("00-") else strip(last)
-    return m.group(1) + "/".join(folders + [last])
-
-
-def main() -> int:
-    from markdown.extensions.toc import slugify
-
-    cards = read_cards()
-    all_ids = {str(meta["id"]) for meta, _ in cards.values() if meta.get("id")}
-    live = published(cards)
-
-    if OUT.exists():
-        shutil.rmtree(OUT)
-    OUT.mkdir(parents=True)
-
-    site, by_id, seen, images = {}, {}, {}, set()
-    for src in sorted(live):
-        meta, text = cards[src]
-        dst = out_path(src)
-        if dst in seen:
-            print(f"ERROR: {src} and {seen[dst]} both map to {dst}", file=sys.stderr)
-            return 1
-        seen[dst] = src
-        site[src] = (dst, meta, text)
-        if meta.get("id"):
-            by_id[str(meta["id"])] = dst
-        images |= referenced_images(src, text)
-
-    for img in sorted(images):
-        dst = OUT / out_path(img)
-        dst.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(img, dst)
-
-    titles = {dst: str(meta.get("title") or dst.stem) for dst, meta, _ in site.values()}
-    withheld, dead = {}, {}
-    for src, (dst, meta, text) in site.items():
-        def render(ref, section):
-            target = by_id.get(ref)
-            if target is None:
-                (withheld if ref in all_ids else dead).setdefault(ref, set()).add(
-                    src.relative_to(ROOT).as_posix())
-                label = Path(ref).name.replace("-", " ")
-                return f"*{label}*" + (f", *{section}*" if section else "")
-            rel = Path(*[".."] * (len(dst.parts) - 1), target).as_posix()
-            if section:
-                return f"[{titles[target]}, *{section}*]({rel}#{slugify(section, '-')})"
-            return f"[{titles[target]}]({rel})"
-
-        def link(m):
-            inner = m.group(1)
-            found = list(XREF_TOKEN.finditer(inner))
-            pieces, pos, i = [], 0, 0
-            while i < len(found):
-                t = found[i]
-                pieces.append(inner[pos:t.start()])
-                if t.group(1):
-                    section, end = None, t.end()
-                    if (i + 1 < len(found) and found[i + 1].group(2)
-                            and inner[t.end():found[i + 1].start()].strip() == ","):
-                        section, end = found[i + 1].group(2), found[i + 1].end()
-                        i += 1
-                    pieces.append(render(t.group(1), section))
-                    pos = end
-                else:
-                    pieces.append(t.group(0))
-                    pos = t.end()
-                i += 1
-            pieces.append(inner[pos:])
-            return "(→ " + "".join(pieces) + ")"
-
-        head = FRONT.match(text)
-        cut = head.end() if head else 0
-        body = normalize(text[cut:])
-        out = OUT / dst
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(text[:cut] + XREF.sub(link, MDLINK.sub(fix_path, body)), encoding="utf-8")
-
-
-    (OUT / "index.md").write_text(HOME, encoding="utf-8")
-    (OUT / "assets").mkdir(exist_ok=True)
-    shutil.copy2(HERE / "book.css", OUT / "assets" / "book.css")
-    if (HERE / "fonts").is_dir():
-        shutil.copytree(HERE / "fonts", OUT / "assets" / "fonts")
-
-    nav = [{"Home": "index.md"}] + [
-        {title: build_nav(ROOT / vol, site)} for vol, (_, title) in VOLUMES.items()
-    ]
-    gen = {"INHERIT": "mkdocs.yml", "docs_dir": "_docs", "nav": nav}
-    (HERE / "_gen.yml").write_text(yaml.safe_dump(gen, allow_unicode=True, sort_keys=False), encoding="utf-8")
-
-    print(f"{len(site)} of {len(cards)} cards published, {len(images)} images, "
-          f"{sum(len(v) for v in withheld.values())} references to unpublished cards left as plain text")
-    for ref, where in sorted(dead.items()):
-        print(f"  WARNING: no card has the id {ref}  <- {', '.join(sorted(where)[:3])}")
-    return 0
-
-
-def build_nav(folder: Path, site: dict) -> list:
-    items = []
-    # alphabetical, except that a preface always leads its folder
-    for child in sorted(folder.iterdir(), key=lambda p: (p.stem != "preface", p.name)):
-        if child.is_dir():
-            sub = build_nav(child, site)
-            if not sub:
-                continue
-            intro = next((c for c in sorted(child.glob("00-*.md")) if c in site), None)
-            title = str(site[intro][1].get("title")) if intro else pretty(child.name)
-            items.append({title: sub})
-        elif child in site:
-            dst, meta, _ = site[child]
-            if dst.name == "index.md":
-                items.insert(0, dst.as_posix())          # section index page comes first
-            else:
-                items.append({str(meta.get("title") or pretty(child.stem)): dst.as_posix()})
-    return items
-
-
-HOME = """---
-title: The Cooking Bible
-hide: [navigation, toc]
----
-
-<div class="title-page" markdown>
-
-# The Cooking Bible
-
-*How to cook, and why the world cooks the way it does.*
-
-[Volume I · The Craft](craft/front/preface.md){ .part-title }
-
-Methods, flavour, every part of the animal, fish, ingredients and the components built from them.
-{ .tp-sub }
-
-[Volume II · The Traditions](world/front/preface.md){ .part-title }
-
-Why cuisines differ, and how to assemble their dishes authentically.
-{ .tp-sub }
-
-Free, and for everyone.
-{ .tp-foot }
-
-</div>
-"""
-
-if __name__ == "__main__":
-    sys.exit(main())

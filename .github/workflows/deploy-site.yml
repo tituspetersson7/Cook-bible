@@ -23,10 +23,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r website/requirements.txt
-      - name: Pick the finished cards
-        run: python website/prepare.py
-      - name: Build the site
-        run: mkdocs build -f website/_gen.yml
+      - name: Build the site from the finished cards
+        run: python website/build.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: website/_site

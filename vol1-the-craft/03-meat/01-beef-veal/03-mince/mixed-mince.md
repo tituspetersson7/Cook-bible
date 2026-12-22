@@ -1,7 +1,7 @@
 ---
 id: meat/beef-veal/mince/mixed-mince
 title: Mixed beef and pork mince (blandfärs)
-names: {sv: blandfärs, de: gemischtes Hackfleisch, Hackfleisch halb und halb}
+names: {sv: blandfärs, de: "gemischtes Hackfleisch, Hackfleisch halb und halb"}
 type: mince
 animal: beef and pork
 fat_percent: 12–20

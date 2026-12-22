@@ -1,7 +1,7 @@
 ---
 id: methods/cure-brine-marinate
 title: Curing, brining and marinating
-names: {fr: salaison, saumurage et marinade, sv: rimning, saltning och marinering}
+names: {fr: "salaison, saumurage et marinade", sv: "rimning, saltning och marinering"}
 type: method
 kind: preparation
 medium: none
