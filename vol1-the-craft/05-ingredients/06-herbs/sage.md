@@ -19,7 +19,7 @@ Culinary sage is the common garden sage and its coloured varieties (purple, tric
 
 **It is a hardy herb.** Thick, leathery leaves hold their oils through a long cook, and sage can go into a stew or a braise early and give more the longer it cooks. Used heavily it turns bitter and camphorous, so a few leaves are enough.
 
-**It fries crisp.** A leaf dropped into hot butter or oil sizzles as its water boils off; in under a minute it is crisp, glassy and fragrant, and the fat takes its flavour. That is the sage of *burro e salvia*, brown butter with crisp sage, the standard sauce for filled pasta and gnocchi (→ `components/sauces/infused-fats/brown-butter`). Fry it in butter after the foam subsides; take it out when the sizzling quietens.
+**It fries crisp.** A leaf dropped into hot butter or oil sizzles as its water boils off; in under a minute it is crisp, glassy and fragrant, and the fat takes its flavour. That is the sage of *burro e salvia*, brown butter with crisp sage, the standard sauce for filled pasta and gnocchi. Fry it in butter after the foam subsides; take it out when the sizzling quietens.
 
 **It likes fat and rich meat.** Pork, veal, liver, duck and sausage, rich beans and squash all have the fat and sweetness to balance sage's bitter resin. The classic pairings: Roman *saltimbocca* (veal, prosciutto, sage), Tuscan beans with sage, pork roasts and sausages, the English sage-and-onion stuffing.
 

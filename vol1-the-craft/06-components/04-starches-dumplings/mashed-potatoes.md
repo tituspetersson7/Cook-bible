@@ -16,9 +16,9 @@ status: done
 
 Floury or all-round potatoes, boiled until soft, passed through a ricer or crushed, and seasoned, with or without butter and milk. How much fat and liquid goes in, and how finely the potato is worked, is the whole difference between one mash and another. None of them is wrong; each is a style, and the scale below sets them side by side.
 
-**What makes it gluey.** A cooked potato is a mass of cells, each full of swollen starch. Separate the cells gently and the mash is light; break them open and the starch spills out and turns it to glue. In Harold McGee's words, "the gooeyness develops when you break open the cooked potato cells and literally beat the starch out of them" (quoted in Food52, *The Absolute Best—& Worst—Way to Mash Potatoes*). So a ricer, a food mill or a sieve is right, and a blender or food processor never is.
+**What makes it gluey.** A cooked potato is a mass of cells, each full of swollen starch. Separate the cells gently and the mash is light; break them open and the starch spills out and turns it to glue. So a ricer, a food mill or a sieve is right, and a blender or food processor never is.
 
-**Which potato.** A floury potato falls apart into separate cells, gives the lightest mash, and takes up the most butter and milk; a waxy one needs more working and takes up less (McGee). All-round potatoes sit between: denser and smoother, they are the ones for a fine purée, worked through a mill and a sieve rather than mashed (→ `ingredients/vegetables/roots-tubers/potato`).
+**Which potato.** A floury potato falls apart into separate cells, gives the lightest mash, and takes up the most butter and milk; a waxy one needs more working and takes up less. All-round potatoes sit between: denser and smoother, they are the ones for a fine purée, worked through a mill and a sieve rather than mashed (→ `ingredients/vegetables/roots-tubers/potato`).
 
 ## The scale
 

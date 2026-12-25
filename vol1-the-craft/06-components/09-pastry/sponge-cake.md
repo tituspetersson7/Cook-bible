@@ -16,7 +16,7 @@ status: done
 
 A sponge is a foam that has been set by baking. Eggs are whisked until they hold air, flour is folded in gently, and there is little or no fat. It rises on the air that was whisked in, and so everything about it is about keeping that air.
 
-There are two families, and they differ in how the eggs are whisked (Joy of Baking, *Foam Cakes Techniques*, n.d.):
+There are two families, and they differ in how the eggs are whisked:
 
 | Kind | The eggs | The fat | Used for |
 |---|---|---|---|

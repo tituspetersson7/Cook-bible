@@ -5,7 +5,7 @@ names: {en: "roast stuffed pork", it: "porchetta"}
 type: assembly
 tradition: italy
 region: Lazio (Ariccia, Castelli Romani), Umbria, Marche
-components: [meat/pork/cuts/pork-belly, meat/pork/cuts/pork-chop, meat/pork/offal/pork-rind, ingredients/vegetables/alliums/garlic, ingredients/spices/black-pepper, methods/roast]
+components: [meat/pork/cuts/pork-belly, meat/pork/cuts/pork-chop, meat/pork/offal/pork-rind, ingredients/vegetables/alliums/garlic, ingredients/spices/black-pepper]
 contains: []
 status: done
 ---
@@ -19,7 +19,7 @@ status: done
 - Skin-on pork belly (→ `meat/pork/cuts/pork-belly`), and a boneless piece of the loin, the muscle the chops are cut from (→ `meat/pork/cuts/pork-chop`), for the home version of a whole pig.
 - The skin, turned to crackling (→ `meat/pork/offal/pork-rind`).
 - Garlic (→ `ingredients/vegetables/alliums/garlic`), rosemary, fennel (wild fennel seed or pollen), and black pepper (→ `ingredients/spices/black-pepper`).
-- Salt, and a long roast (→ `methods/roast`).
+- Salt, and a long roast.
 
 **The authentic decisions:**
 - **A boned, rolled, tied roast** with the skin outside.
@@ -43,8 +43,8 @@ status: done
 3. **Roll:** lay the loin along one edge of the belly and roll the belly tightly round it, skin outside. Tie it with butcher's twine at 2.5 cm intervals.
 4. **Dry the skin:** refrigerate it uncovered on a rack for 12–24 hours. The skin should feel like dry paper, not tacky, before it goes in the oven.
 5. **Temper:** take it out 2 hours before roasting.
-6. **Roast** on a rack over a tray, at 150 °C, until the middle reads 66–68 °C, about 3 hours for this size (→ `methods/roast`). The skin should stay fairly pale; if it darkens fast, lower the oven to 140 °C.
-7. **Rest** 30–45 minutes, loosely covered.
+6. **Roast** on a rack over a tray, at 150 °C, until the middle reads 66–68 °C, about 3 hours for this size. The skin should stay fairly pale; if it darkens fast, lower the oven to 140 °C. Rolling carries the surface of the meat into the middle, so the core must hold its heat as well as reach it: 7 minutes at 66 °C, or 4 at 68 °C (→ `appendices/temperature-tables`, *Table A*).
+7. **Rest** 30–45 minutes, loosely covered, with the probe left in. A roast this thick holds its temperature for the first minutes of the rest, and that is the hold; if the core falls below 66 °C before it is done, put it back in the oven.
 8. **Puff the skin:** wipe off any loose salt, raise the oven to 250 °C and return the roast for 15–25 minutes, turning it once or twice so that the whole round of skin faces the heat, until it blisters and puffs into crackling. Take it out the moment it has. The core rises to about 70 °C.
 9. **Slice** thick, with a serrated knife, so that the crackling is cut through and not crushed, and serve with the skin on each slice.
 

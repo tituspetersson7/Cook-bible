@@ -16,7 +16,7 @@ status: done
 
 Caramel is not an ingredient but what sugar becomes when it is heated far beyond melting. Ordinary white sugar (→ `ingredients/sweeteners/sweeteners`) melts, loses water and then breaks down into hundreds of new bitter and aromatic compounds: the brown colour and the caramel taste. Poured out and cooled it sets hard and glassy.
 
-There are two ways to make it (LFWC, *Making Caramel: Wet and Dry*, n.d.):
+There are two ways to make it:
 
 - **Dry:** sugar alone in a heavy pan, melted without stirring, the unmelted sugar pushed gently in as the edges liquefy. Faster, with a deeper flavour, and easier to burn.
 - **Wet:** sugar dissolved in water first, then boiled until the water is gone and the sugar browns. Slower, more even and more forgiving. The Dobos caramel is made this way.
@@ -53,7 +53,7 @@ For a hard caramel by the wet method: about **200 g sugar to 180 ml water,** wit
 
 ## Safety
 
-**Hot caramel burns badly and sticks to skin.** At 160 °C it cannot be shaken off. Keep a bowl of cold water by the stove, use a long spoon, and never touch it. Stand back when cold liquid goes into hot caramel: it bubbles violently (LFWC, as above).
+**Hot caramel burns badly and sticks to skin.** At 160 °C it cannot be shaken off. Keep a bowl of cold water by the stove, use a long spoon, and never touch it. Stand back when cold liquid goes into hot caramel: it bubbles violently.
 
 ## Critical variables
 

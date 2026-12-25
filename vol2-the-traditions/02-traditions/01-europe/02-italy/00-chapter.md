@@ -55,27 +55,27 @@ Pasta divides along the same line as the fat, and for the same reasons of land a
 
 The sauces follow the pasta. Dried pasta carries the oil, garlic, tomato and seafood sauces of the south (→ `components/sauces/emulsion/oil-and-starch-water`, `components/sauces/puree-bodied/tomato-sauces`); egg pasta carries the butter, cream and slow meat *ragù* of the north (→ `components/sauces/reduction/meat-ragu`). Tagliatelle with a Bolognese ragù and spaghetti with clams are not two versions of one idea, but two different cuisines.
 
-## The pantry (and Swedish substitutes)
+## The pantry, and what can stand in
 
-| Ingredient | In Sweden | Substitute, and what it costs |
+| Ingredient | Where to find it | Substitute, and what it costs |
 |---|---|---|
 | Bronze-cut dried pasta (→ `components/pasta/cooking-dried-pasta`) | Larger supermarkets; Italian delis | Ordinary dried pasta: the sauce clings less, and the water is less starchy |
 | Extra virgin olive oil (→ `ingredients/fats-oils/olive-oil`) | Everywhere | None needed; choose a fresh, peppery one for finishing |
-| Parmigiano Reggiano, Grana Padano (→ `ingredients/dairy/cheese/parmigiano-reggiano`, `ingredients/dairy/cheese/grana-padano`) | Everywhere | Västerbotten is not a substitute: its flavour is different |
+| Parmigiano Reggiano, Grana Padano (→ `ingredients/dairy/cheese/parmigiano-reggiano`, `ingredients/dairy/cheese/grana-padano`) | Everywhere | Each stands in for the other; no other hard cheese tastes the same |
 | Pecorino Romano (→ `ingredients/dairy/cheese/pecorino-romano`) | Larger supermarkets, delis | Parmigiano; milder, less salty, not sheep |
 | Guanciale (→ `ingredients/cured-meats/guanciale-pancetta`) | Delis, some butchers | Pancetta, then unsmoked bacon; less fat, less flavour |
 | Dried chilli (*peperoncino*) (→ `ingredients/spices/chilli`) | Everywhere | None needed |
 | San Marzano or other good tinned tomatoes (→ `ingredients/vegetables/fruiting-vegetables/tomato`) | Larger supermarkets | Good-quality tinned whole tomatoes |
-| Anchovies in oil or salt (→ `fish-shellfish/cured-preserved/anchovies`) | Everywhere; note that Swedish *ansjovis* is spiced sprat, not anchovy | Look for *sardeller* |
-| Tipo 00 flour (→ `ingredients/grains-pulses/wheat-flour`) | Larger supermarkets | *Vetemjöl special*: close, a little stronger |
+| Anchovies in oil or salt (→ `fish-shellfish/cured-preserved/anchovies`) | Everywhere | None. In Scandinavia read the label: *ansjovis* there is spiced sprat, not anchovy |
+| Tipo 00 flour (→ `ingredients/grains-pulses/wheat-flour`) | Larger supermarkets | Plain flour: close, a little stronger |
 | Carnaroli, Arborio, Vialone Nano (→ `ingredients/grains-pulses/rice`) | Everywhere | None: other rice does not make risotto |
 | Mozzarella di bufala, fior di latte (→ `ingredients/dairy/cheese/mozzarella`) | Larger supermarkets | Fior di latte for cooking; bufala raw |
 | Mascarpone, ricotta (→ `ingredients/dairy/cheese/mascarpone`, `ingredients/dairy/cheese/ricotta`) | Everywhere | None needed |
 | Prosciutto di Parma, mortadella (→ `ingredients/cured-meats/prosciutto`, `ingredients/cured-meats/mortadella`) | Everywhere; sliced to order in delis | Pre-sliced packs: drier, less fragrant |
 | Salame Milano, salame Napoli (→ `ingredients/cured-meats/salame-milano`, `ingredients/cured-meats/salame-napoli`) | Everywhere; Napoli at Italian delis | Any good dry-cured salami for the platter; for cooking, the smoked Napoli has no plain substitute |
-| Salsiccia (→ `components/forcemeats/sausages/fresh/salsiccia`) | Italian delis and some butchers; *salsiccia* in larger supermarkets | Swedish fresh pork sausage is finer and milder: make it, or season a coarse pork mince with fennel, garlic and pepper |
-| Dried porcini (→ `ingredients/fungi/porcini`) | Everywhere | *Karl Johan*, the same mushroom, dried at home from the Swedish forest |
-| Marsala (→ `ingredients/alcohol/fortified-wine`) | Systembolaget, by order | A dry madeira; sherry in a pinch |
+| Salsiccia (→ `components/forcemeats/sausages/fresh/salsiccia`) | Italian delis and some butchers; *salsiccia* in larger supermarkets | An ordinary fresh pork sausage is finer and milder: make it, or season a coarse pork mince with fennel, garlic and pepper |
+| Dried porcini (→ `ingredients/fungi/porcini`) | Everywhere | None needed; the same mushroom, the cep or penny bun, can be foraged and dried at home |
+| Marsala (→ `ingredients/alcohol/fortified-wine`) | Wine shops | A dry madeira; sherry in a pinch |
 | Savoiardi (→ `components/pastry/ladyfingers`) | Larger supermarkets | Any dry, crisp sponge finger; or bake them, and dry them well |
 | Mentuccia (Roman mint) (→ `ingredients/herbs/mint`) | Rarely sold | Spearmint with a little fresh oregano or marjoram |
 | Ox tripe (→ `meat/beef-veal/offal/tripe`) | Some butchers, and Turkish and halal butchers; usually sold precooked | None: precooked tripe needs only a blanching before the sauce |
@@ -113,7 +113,7 @@ Piedmont, Lombardy, the Veneto, Friuli, Trentino and Emilia-Romagna: the cooking
 
 Tuscany, Umbria, Lazio and the Marche: olive oil and bread, beans, pork, sheep's cheese, and grilling over wood.
 
-- **Tuscany:** plain food of the first quality. Its bread is baked without salt, and, by the legend, has been since a twelfth-century quarrel with Pisa over the salt trade. The bread goes stale fast, and its cooking is full of ways to use it: soups, salads and crumbs. Tuscans are the *mangiafagioli,* bean-eaters, and their olive oil is green and peppery. The great steak of the region, the *bistecca alla fiorentina* of Chianina beef, is grilled over embers and is a grilling lesson more than a recipe (→ `methods/grill-broil`).
+- **Tuscany:** plain food of the first quality. Its bread is baked without salt, and, by the legend, has been since a twelfth-century quarrel with Pisa over the salt trade. The bread goes stale fast, and its cooking is full of ways to use it: soups, salads and crumbs. Tuscans are the *mangiafagioli,* bean-eaters, and their olive oil is green and peppery. The great steak of the region, the *bistecca alla fiorentina* of Chianina beef, is grilled over embers and is a grilling lesson more than a recipe.
 - **Umbria,** inland: the black truffle of Norcia, the lentils of Castelluccio, and pork. The men of Norcia were Italy's travelling pork butchers, so that a pork butcher in Italy is still a *norcino*.
 - **Lazio and Rome:** pecorino and guanciale, and the four great pastas made from them. The Roman *quinto quarto,* the fifth quarter, is the offal: by tradition, the workers of the Testaccio slaughterhouse were paid partly in it, and the trattorie round it built a cuisine of tripe, oxtail and sweetbreads. Porchetta comes from the hill towns south-east of Rome, around Ariccia.
 - **The Marche,** on the Adriatic: fish soups, stuffed fried olives (*olive all'ascolana*), and the baked pasta *vincisgrassi*.

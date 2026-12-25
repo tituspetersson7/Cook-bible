@@ -163,6 +163,8 @@ Breads differ along a few lines, and knowing the line tells you what a bread wil
 
 **Toasting browns it.** Dry crumb in hot fat or a hot oven browns fast, by Maillard reactions, into croutons and crumbs. Bread already dry browns more evenly than fresh.
 
+**Grilled, it chars.** A toaster dries and browns a slice evenly. Live coals, a hot grill or a ridged pan do more: a slice 1.5–2 cm thick, 2–3 minutes a side, comes off dark at the ridges, smoky, and dry through its outer third, with a soft middle. That dry crust holds oil or a wet topping without going limp, and it is rough enough to grate a clove of garlic rubbed over it (→ `methods/grill-broil`).
+
 **The crust and the crumb behave differently.** The crust is dry and caramelised and holds its shape; the crumb is soft and absorbent. A bread salad wants both: torn pieces with their crust, dried, and then soaked.
 
 **Salt in the bread matters.** An unsalted bread, such as the Tuscan loaf, takes the salt of what is put on it. A salted bread, soaked in a dish, adds its own salt to it.

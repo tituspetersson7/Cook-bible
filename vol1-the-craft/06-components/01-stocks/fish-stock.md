@@ -25,7 +25,7 @@ A light stock made from the **raw** bones, heads and trimmings of fish, simmered
 
 **Longer is not better.** Most kitchens stop by 30 minutes, because past that the stock turns from sweet to muddy and strongly fishy, and the bones begin to taste of what they are. One or two cooks argue for a slow three hours at a tremble; the weight of practice is the short simmer, and it is what this card uses.
 
-**Heads give the body, and the gills give the bitterness.** The head holds most of the gelatin and the best flavour. It must be cleaned first: **gills and blood make a stock bitter and cloudy** (Great British Chefs, *How to make fish stock*, n.d.).
+**Heads give the body, and the gills give the bitterness.** The head holds most of the gelatin and the best flavour. It must be cleaned first: **gills and blood make a stock bitter and cloudy**.
 
 **A bare simmer keeps it clear.** As in any stock, the proteins from the bones coagulate and rise as scum, which is skimmed; a hard boil churns them into the liquid and the stock clouds (→ `methods/boil-simmer-poach`).
 

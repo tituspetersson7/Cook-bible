@@ -15,11 +15,11 @@ There are few ways to stop spoilage, and every cuisine uses some of them.
 
 - **Drying** removes the water that microbes need. Sun-dried tomatoes and figs in the south, wind-dried fish (→ `fish-shellfish/cured-preserved/dried-fish`) and flatbreads in the north, dried mushrooms, beans and grains everywhere.
 - **Salting** draws water out and makes the rest hostile to most microbes. Salt pork, salt cod (→ `fish-shellfish/cured-preserved/salt-cod`), cured hams, anchovies, salted herring.
-- **Smoking** dries the surface and adds compounds that slow spoilage. Smoked sausages, bacon, fish and cheese (link).
+- **Smoking** dries the surface and adds compounds that slow spoilage. Smoked sausages, bacon, fish and cheese (→ `methods/smoke`).
 - **Fermenting** lets harmless microbes take over first. Their acid or alcohol protects the food: sauerkraut (→ `ingredients/condiments-ferments/sauerkraut`), kimchi, soured milk, yoghurt, cheese, miso, soy sauce, fish sauce, wine and vinegar.
 - **Pickling** adds acid from outside, usually vinegar (→ `ingredients/condiments-ferments/vinegar`).
 - **Sugar** binds water in jams, preserves and candied fruit.
-- **Fat** (→ `ingredients/fats-oils/animal-fats`) seals: confit (link), potted meats, rillettes, butter poured over a pie.
+- **Fat** (→ `ingredients/fats-oils/animal-fats`) seals: confit (→ `methods/confit`), potted meats, rillettes, butter poured over a pie.
 - **Cold** was used wherever it was free: cellars, snow, ice houses, and the dry cold mountain air that cures the great hams.
 
 ## Where it shows

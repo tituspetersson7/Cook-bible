@@ -74,21 +74,21 @@ The Hungarian kitchen follows the calendar more closely than the map. Read the w
 
 The paprika stews are the famous half of Hungarian cooking; they are not the whole of it. The clear Sunday broth, *húsleves*, stands opposite the red soups. *Főzelék*, vegetables thickened into a main course, is what most Hungarians actually eat on a weekday. The noodle dishes, savoury and sweet (*túrós csusza* with curd cheese and bacon, *káposztás tészta* with cabbage, *mákos tészta* with poppy seed and sugar), are a course of their own. And the pastry kitchen of Budapest, *rétes,* the layered *torta,* the Transylvanian chimney cake *kürtőskalács,* is as Hungarian as the cauldron. To drink: the sweet wines of Tokaj, the reds of Eger and Villány, and *pálinka*, fruit brandy.
 
-## The pantry (and Swedish substitutes)
+## The pantry, and what can stand in
 
-| Ingredient | In Sweden | Substitute, and what it costs |
+| Ingredient | Where to find it | Substitute, and what it costs |
 |---|---|---|
 | Hungarian sweet paprika, *édesnemes* (→ `ingredients/spices/paprika`) | Larger supermarkets, delis, Eastern European shops; buy small and often, since it fades | Ordinary sweet paprika: less sweetness and colour. **Never smoked paprika,** which is Spanish and changes the dish, Hungarian smoked flavour comes from meat |
-| Lard (→ `ingredients/fats-oils/animal-fats`) | *Ister* | Duck or goose fat; butter with a little oil: less savoury |
-| Sour cream, *tejföl*, about 20% (→ `ingredients/dairy/cultured-dairy`) | Full-fat sour cream; crème fraîche | *Gräddfil* (12%) splits in heat. Crème fraîche of 30% or more does not, and needs flour only to thicken |
-| Caraway (→ `ingredients/spices/caraway`) | *Kummin* (not *spiskummin*, which is cumin) | None: it is the seed the dishes want |
-| Sauerkraut (→ `ingredients/condiments-ferments/sauerkraut`) | *Surkål*, in jars and tins | Taste before rinsing; raw sauerkraut is better than pasteurised |
-| Smoked knuckle, ribs, neck (→ `meat/pork/cuts/pork-knuckle`, `meat/pork/cuts/pork-ribs`, `meat/pork/cuts/pork-neck`) | *Rökt fläsklägg*, *kassler*, smoked ribs | Unsmoked cured belly (→ `meat/pork/cuts/pork-belly`): savoury, without the smoke |
-| Smoked back fat, *szalonna* (→ `ingredients/fats-oils/animal-fats`) | Smoked side pork, *rökt sidfläsk* | Pancetta (→ `ingredients/cured-meats/guanciale-pancetta`): unsmoked, milder |
+| Lard (→ `ingredients/fats-oils/animal-fats`) | Supermarkets, butchers | Duck or goose fat; butter with a little oil: less savoury |
+| Sour cream, *tejföl*, about 20% (→ `ingredients/dairy/cultured-dairy`) | Supermarkets; read the fat content | A light soured cream, 12% or so, splits in heat. Crème fraîche of 30% or more does not, and needs flour only to thicken |
+| Caraway (→ `ingredients/spices/caraway`) | Everywhere; do not mistake it for cumin, whose name it shares in several languages | None: it is the seed the dishes want |
+| Sauerkraut (→ `ingredients/condiments-ferments/sauerkraut`) | Everywhere, in jars and tins | Taste before rinsing; raw sauerkraut is better than pasteurised |
+| Smoked knuckle, ribs, neck (→ `meat/pork/cuts/pork-knuckle`, `meat/pork/cuts/pork-ribs`, `meat/pork/cuts/pork-neck`) | Butchers, larger supermarkets, Eastern European shops | Unsmoked cured belly (→ `meat/pork/cuts/pork-belly`): savoury, without the smoke |
+| Smoked back fat, *szalonna* (→ `ingredients/fats-oils/animal-fats`) | Eastern European shops | Smoked bacon in the piece; or pancetta (→ `ingredients/cured-meats/guanciale-pancetta`): unsmoked, milder |
 | *Kolbász* (→ `components/forcemeats/sausages/smoked-dried/kolbasz`) | Delis, Eastern European shops | A Polish smoked sausage. Chorizo is a different sausage, made with Spanish smoked paprika |
-| Hungarian wax peppers (→ `ingredients/vegetables/fruiting-vegetables/sweet-peppers`) | Long pointed sweet peppers | Bell peppers: sweeter, less aromatic |
-| Parsley root (→ `ingredients/vegetables/roots-tubers/parsnip-parsley-root`) | *Persiljerot*, autumn and winter | Parsnip: sweeter |
-| *Túró,* dry curd cheese | Not sold | *Kvarg*, drained (→ `ingredients/dairy/cultured-dairy`); or cottage cheese pressed dry |
+| Hungarian wax peppers (→ `ingredients/vegetables/fruiting-vegetables/sweet-peppers`) | Hungarian and Turkish shops, in season | Long pointed sweet peppers; or bell peppers: sweeter, less aromatic |
+| Parsley root (→ `ingredients/vegetables/roots-tubers/parsnip-parsley-root`) | Larger supermarkets, autumn and winter | Parsnip: sweeter |
+| *Túró,* dry curd cheese | Eastern European shops | Quark, drained (→ `ingredients/dairy/cultured-dairy`); or cottage cheese pressed dry |
 
 ## Regional variants
 

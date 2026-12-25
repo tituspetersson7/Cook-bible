@@ -42,7 +42,7 @@ Per 100 g, pine nuts are roughly two-thirds fat (about 68 g), with 14 g protein 
 
 ## Safety
 
-**Pine mouth.** Some people who eat pine nuts, mostly of the Asian kind, report a bitter or metallic taste that begins a day or two later and lasts for days or weeks. It is not known to be harmful, and its cause is still uncertain (NPR, *Cause of foul pine nut taste befuddles scientists,* 2012). If it happens, change the kind or the supplier.
+**Pine mouth.** Some people who eat pine nuts, mostly of the Asian kind, report a bitter or metallic taste that begins a day or two later and lasts for days or weeks. It is not known to be harmful, and its cause is still uncertain. If it happens, change the kind or the supplier.
 
 ## Buying and storing
 

@@ -27,13 +27,13 @@ Mustard is the seed of three plants of the cabbage family: **white or yellow** (
 | **English** | Brown and yellow | Often sold as a powder or a hot paste, sometimes thickened with wheat flour |
 | **Honey mustards and sweet mustards** | Varies | Sugar or honey softens the sharpness |
 
-**Dijon is a style, not a place.** It began as a Burgundian mustard, and in the eighteenth century Jean Naigeon is said to have replaced the vinegar with verjuice, the sour juice of unripe grapes, which gave it its dry, subtle acidity. The Grey-Poupon recipe of 1866 is reported to have used white wine from Burgundy. The name is no longer protected: it is now generic, and a mustard sold as Dijon need not have been made there (France.fr, *All you need to know about Dijon mustard*).
+**Dijon is a style, not a place.** It began as a Burgundian mustard, and in the eighteenth century Jean Naigeon is said to have replaced the vinegar with verjuice, the sour juice of unripe grapes, which gave it its dry, subtle acidity. The Grey-Poupon recipe of 1866 is reported to have used white wine from Burgundy. The name is no longer protected: it is now generic, and a mustard sold as Dijon need not have been made there.
 
 ## Behaviour in cooking
 
 **The pungency is fixed at the jar, and goes with heat.** What reaches the pan is already made. The compound is volatile, and the enzyme is destroyed by boiling, steaming and other cooking (Cools and Terry (2018)). So mustard boiled in a sauce goes flat: the sharpness that cut the cream has gone up with the steam. **Stir it in at the end, off the heat,** and taste. Mustard cooked into a dish contributes tang and body, but not heat.
 
-**Water and acid set the level, in the making.** Cold water slows the enzyme and gives a long, hot build, and hot water kills it and makes a milder mustard. Vinegar, with its low pH, stops the enzyme, so it fixes the heat at the point where it is added. A cook mixing mustard powder gets the most heat by wetting it with cool water, letting it stand for a few minutes, and adding the acid after (PopSci, *When the mustard shortage hits, make your own*). A freshly ground homemade mustard is harsh and bitter, and a day or two in the refrigerator mellows it.
+**Water and acid set the level, in the making.** Cold water slows the enzyme and gives a long, hot build, and hot water kills it and makes a milder mustard. Vinegar, with its low pH, stops the enzyme, so it fixes the heat at the point where it is added. A cook mixing mustard powder gets the most heat by wetting it with cool water, letting it stand for a few minutes, and adding the acid after. A freshly ground homemade mustard is harsh and bitter, and a day or two in the refrigerator mellows it.
 
 **It is salty and sour as well as hot.** A spoonful seasons a sauce as it flavours it, so taste before adding salt.
 
@@ -63,7 +63,7 @@ Mustard is the seed of three plants of the cabbage family: **white or yellow** (
 ## Buying and storing
 
 - **For Dijon, read the label:** brown seed, and wine, verjuice or vinegar. The name alone says nothing about where it was made. In Sweden it is sold as *dijonsenap*.
-- **For gluten,** read the label. English mustards can be thickened with wheat flour, and a mustard made with malt vinegar contains barley (Safeway, *Yellow, Dijon, spicy brown, whole grain and honey mustard explained*).
+- **For gluten,** read the label. English mustards can be thickened with wheat flour, and a mustard made with malt vinegar contains barley.
 - **A jar keeps for months, closed and cold,** but its volatile heat fades slowly with time and air, so an old jar is a flat one.
 - **Mustard powder** stays potent while dry. Buy it in small amounts.
 

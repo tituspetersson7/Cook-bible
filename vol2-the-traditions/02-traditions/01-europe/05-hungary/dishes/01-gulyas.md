@@ -5,7 +5,7 @@ names: {hu: gulyásleves, en: goulash soup}
 type: assembly
 tradition: hungary
 region: the Great Plain, and all of Hungary
-components: [ingredients/vegetables/alliums/onion, ingredients/fats-oils/animal-fats, ingredients/spices/paprika, ingredients/spices/caraway, ingredients/vegetables/roots-tubers/carrot, ingredients/vegetables/roots-tubers/parsnip-parsley-root, ingredients/vegetables/roots-tubers/celeriac, ingredients/vegetables/roots-tubers/potato, ingredients/vegetables/fruiting-vegetables/sweet-peppers, components/starches-dumplings/csipetke, meat/beef-veal/cuts/beef-shin, meat/beef-veal/cuts/chuck, meat/lamb/cuts/lamb-shoulder, meat/lamb/cuts/lamb-neck, meat/pork/cuts/pork-shoulder, ingredients/vegetables/alliums/garlic, ingredients/vegetables/fruiting-vegetables/tomato]
+components: [ingredients/vegetables/alliums/onion, ingredients/fats-oils/animal-fats, ingredients/spices/paprika, ingredients/spices/caraway, ingredients/vegetables/roots-tubers/carrot, ingredients/vegetables/roots-tubers/parsnip-parsley-root, ingredients/vegetables/roots-tubers/celeriac, ingredients/vegetables/roots-tubers/potato, ingredients/vegetables/fruiting-vegetables/sweet-peppers, components/starches-dumplings/csipetke, meat/beef-veal/cuts/beef-shin, ingredients/vegetables/alliums/garlic, ingredients/vegetables/fruiting-vegetables/tomato]
 status: done
 ---
 
@@ -18,7 +18,7 @@ status: done
 
 - **Onion** (→ `ingredients/vegetables/alliums/onion`) **and lard** (→ `ingredients/fats-oils/animal-fats`), the base, as for pörkölt.
 - **Sweet paprika,** bloomed off the heat (→ `ingredients/spices/paprika`).
-- **The meat,** in small cubes: beef above all (see below).
+- **The meat,** in small cubes: beef above all, the shin best of all (→ `meat/beef-veal/cuts/beef-shin`); the others are below.
 - **Caraway,** ground or whole, as important as the paprika (→ `ingredients/spices/caraway`); and garlic (→ `ingredients/vegetables/alliums/garlic`).
 - **Vegetables:** carrot, parsnip or parsley root, celeriac, a little tomato, a mild Hungarian wax pepper; and **potatoes,** added for the last half hour (→ `ingredients/vegetables/roots-tubers/carrot`, `ingredients/vegetables/roots-tubers/parsnip-parsley-root`, `ingredients/vegetables/roots-tubers/celeriac`, `ingredients/vegetables/fruiting-vegetables/sweet-peppers`, `ingredients/vegetables/roots-tubers/potato`, `ingredients/vegetables/fruiting-vegetables/tomato`).
 - **Water,** or a light stock, simmered gently.

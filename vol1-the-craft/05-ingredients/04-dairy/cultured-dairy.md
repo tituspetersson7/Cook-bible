@@ -43,7 +43,7 @@ Acid in the dish, salt and long holding all make splitting more likely.
 
 **It adds acid.** Cultured dairy brings sourness as well as richness. It balances sweetness, brightens a heavy stew, and cools chilli.
 
-**Rescue:** a split sauce can sometimes be brought back by whisking in a little cold cream, or by blending; a little starch slurry, simmered briefly, helps (→ `components/sauces/starch-thickened/starch-slurries`). Better to prevent it.
+**Rescue:** a split sauce can sometimes be brought back by whisking in a little cold cream, or by blending; a little starch slurry, simmered briefly, helps. Better to prevent it.
 
 ## Buying and storing
 

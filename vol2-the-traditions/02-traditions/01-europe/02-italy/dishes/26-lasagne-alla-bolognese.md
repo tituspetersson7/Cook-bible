@@ -5,7 +5,7 @@ names: {en: "baked Bolognese lasagne", it: "lasagne verdi alla bolognese, lasagn
 type: assembly
 tradition: italy
 region: Emilia-Romagna (Bologna)
-components: [components/pasta/fresh-egg-pasta, components/sauces/reduction/meat-ragu, components/sauces/starch-thickened/bechamel, ingredients/vegetables/leaves/spinach, ingredients/dairy/cheese/parmigiano-reggiano, methods/boil-simmer-poach]
+components: [components/pasta/fresh-egg-pasta, components/sauces/reduction/meat-ragu, components/sauces/starch-thickened/bechamel, ingredients/vegetables/leaves/spinach, ingredients/dairy/cheese/parmigiano-reggiano]
 status: done
 ---
 
@@ -21,7 +21,7 @@ status: done
 - **Ragù:** the whole batch of the Bolognese sauce, cooked at least three hours and cooled until it is thick and nearly dry (→ `components/sauces/reduction/meat-ragu`, *The north*).
 - **Béchamel:** loose, so that it runs into the layers (→ `components/sauces/starch-thickened/bechamel`).
 - **Parmigiano Reggiano,** grated (→ `ingredients/dairy/cheese/parmigiano-reggiano`).
-- Sheets are blanched before assembly (→ `methods/boil-simmer-poach`).
+- Sheets are blanched before assembly.
 
 ## The shape of the dish
 

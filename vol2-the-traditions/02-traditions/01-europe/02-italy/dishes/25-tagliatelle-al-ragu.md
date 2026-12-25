@@ -36,7 +36,7 @@ status: done
 4. Parmigiano at the table.
 
 **Variants:**
-- **Lasagne alla bolognese:** with béchamel and green or plain egg pasta (link to lasagna).
+- **Lasagne alla bolognese:** with béchamel and green or plain egg pasta (→ `traditions/europe/italy/dishes/lasagne-alla-bolognese`).
 
 **Common liberties, and what they cost:**
 - **Spaghetti:** the ragù falls off a smooth, thin strand.

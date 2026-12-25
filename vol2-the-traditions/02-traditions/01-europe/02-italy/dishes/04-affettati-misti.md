@@ -15,7 +15,7 @@ status: done
 
 **Lineage:** Italy cures pork and beef in every region, and each town has its own, so the plate varies from place to place and is called *affettati* (sliced things) or *salumi.* It is the opening of a meal in a trattoria and the whole of a light supper. The cured meats are a subject of their own; this card is for the platter.
 
-**What goes on the platter** (plain-text names; each of these is a product with its own region and production):
+**Components:** the cured meats below, a few of them, each with its own region and its own way of being made, and plain bread (→ `ingredients/grains-pulses/bread`).
 
 | Meat | What it is | Notes |
 |---|---|---|
@@ -33,7 +33,7 @@ status: done
 - **Cut to order,** not in advance. A slice left open dries, darkens and loses its smell.
 - **Served at 18–20 °C.** The fat of pork starts to soften at about 25–30 °C. Straight from the fridge it is waxy and tasteless; at room temperature it melts and the aroma comes out. Take the meat out 20–30 minutes before.
 - **Few kinds,** three to five, from mild to strong.
-- **Bread, plain and good,** as the accompaniment: unsalted in Tuscany, fried dough (*gnocco fritto* or *torta fritta*) in Emilia, *grissini* in Piedmont (→ `ingredients/grains-pulses/bread`).
+- **Bread, plain and good,** as the accompaniment: unsalted in Tuscany, fried dough (*gnocco fritto* or *torta fritta*) in Emilia, *grissini* in Piedmont.
 - **Something sharp to cut the fat:** pickled vegetables (*giardiniera*), olives, or in summer melon or figs with prosciutto.
 
 **Sequence and timing (four to six as a starter):**
@@ -51,7 +51,7 @@ status: done
 **Variants:**
 - **With melon** (*prosciutto e melone*) or **figs** (*prosciutto e fichi*): sweet and salty.
 - **A *tagliere*:** the platter on a wooden board with cheeses, honey and jam.
-- **Bresaola alla rucola:** the carpaccio treatment (see `carpaccio`).
+- **Bresaola alla rucola:** the carpaccio treatment (oil, lemon, rocket and shaved cheese).
 
 **Common liberties, and what they cost:**
 - **Pre-sliced and packaged:** dry, with little smell.

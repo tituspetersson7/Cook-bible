@@ -5,7 +5,7 @@ names: {en: "beef carpaccio", it: "carpaccio di manzo"}
 type: assembly
 tradition: italy
 region: Veneto (Venice)
-components: [meat/beef-veal/cuts/beef-fillet, methods/pound-grind, ingredients/fats-oils/olive-oil, ingredients/fruit-berries/citrus/lemon]
+components: [meat/beef-veal/cuts/beef-fillet, ingredients/fats-oils/olive-oil, ingredients/fruit-berries/citrus/lemon]
 status: done
 ---
 
@@ -17,7 +17,7 @@ status: done
 **Lineage:** Invented in Venice, at Harry's Bar, by Giuseppe Cipriani around 1950, for a countess whose doctor had forbidden her cooked meat, as the story is told. He named it for the painter Vittore Carpaccio, whose reds and whites were being exhibited in the city. The first version was dressed with a thin sauce of mayonnaise, Worcestershire sauce, lemon and milk, drizzled over in a lattice; the version now served almost everywhere is simpler.
 
 **Components:**
-- Beef fillet, trimmed (→ `meat/beef-veal/cuts/beef-fillet`), firmed in the freezer and sliced thin (→ `methods/pound-grind`).
+- Beef fillet, trimmed (→ `meat/beef-veal/cuts/beef-fillet`), firmed in the freezer and sliced thin.
 - Olive oil (→ `ingredients/fats-oils/olive-oil`), lemon juice, and flaky salt (→ `ingredients/fruit-berries/citrus/lemon`).
 
 **The authentic decisions:**
@@ -28,7 +28,7 @@ status: done
 - **Served on a cold plate.**
 
 **Why the details matter.**
-- **Safety.** Raw beef from a whole muscle carries its bacteria on the surface, so the inside of an intact piece is clean; mince, and meat that has been needle-tenderised, mix the surface into the middle and are not safe raw (→ `meat/beef-veal/cuts/beef-fillet`, `methods/pound-grind`). The piece must be bought fresh, from a butcher you trust, and kept below 4 °C. The outer millimetre is cut off before slicing, and the knife and board are clean.
+- **Safety.** Raw beef from a whole muscle carries its bacteria on the surface, so the inside of an intact piece is clean; mince, and meat that has been needle-tenderised, mix the surface into the middle and are not safe raw (→ `meat/beef-veal/cuts/beef-fillet`, *Doneness and safety*). The piece must be bought fresh, from a butcher you trust, and kept below 4 °C. The outer millimetre is cut off before slicing, and the knife and board are clean.
 - **Firming.** Cut on a cold, firm piece: wrapped and held for 45–90 minutes at −18 °C, the fillet is stiff at the surface and still yielding at the core, and a long sharp knife takes a slice of 1–2 mm from it. A piece frozen solid breaks, one that is warm tears. The outer layer should stiffen; the centre should not be frozen through.
 - **Late dressing.** Lemon juice and salt both act on raw meat at once: the acid denatures the surface protein, which turns it grey and opaque, and the salt draws out water and cooks the slice through. Dressed at the table, the slices stay red, glossy and soft.
 - **Thinness.** A slice 1 mm thick has no chew to speak of; it melts. At 5 mm it is a raw steak.

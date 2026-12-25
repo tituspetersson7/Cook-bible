@@ -5,7 +5,7 @@ names: {en: "Sicilian rice balls (and Roman supplì)", it: "arancini, arancine, 
 type: assembly
 tradition: italy
 region: Sicily (Palermo, Catania); supplì from Rome
-components: [components/starches-dumplings/cooking-rice, components/sauces/reduction/meat-ragu, components/sauces/puree-bodied/tomato-sauces, components/doughs-coatings/breading, methods/deep-fry, ingredients/dairy/cheese/mozzarella]
+components: [components/starches-dumplings/cooking-rice, components/sauces/reduction/meat-ragu, components/sauces/puree-bodied/tomato-sauces, components/doughs-coatings/breading, ingredients/dairy/cheese/mozzarella]
 contains: [gluten, egg, milk]
 status: done
 ---
@@ -18,7 +18,7 @@ status: done
 **Components:**
 - Cold risotto (→ `components/starches-dumplings/cooking-rice`), with saffron, or a plain risotto: made a day ahead, and on the stiff side.
 - Filling: a thick meat ragù with peas (→ `components/sauces/reduction/meat-ragu`, *The north*) or a tomato sauce (→ `components/sauces/puree-bodied/tomato-sauces`), with mozzarella (→ `ingredients/dairy/cheese/mozzarella`).
-- Breading (→ `components/doughs-coatings/breading`), fried in deep oil (→ `methods/deep-fry`).
+- Breading (→ `components/doughs-coatings/breading`), fried in deep oil.
 
 **Why the risotto must be cold.** Cooked starch is soft while hot. As it cools, the amylose chains line up and crystallise, a change called retrogradation, and the rice sets from a soft mass into a firm, mouldable one. This is why cold risotto can be moulded, rolled and breaded, and warm risotto cannot. It needs at least 6 hours in the refrigerator, spread thin on a tray so that it cools through: a day is better.
 

@@ -16,7 +16,7 @@ Cream of tartar is **potassium bitartrate,** the potassium salt of tartaric acid
 
 ## Behaviour in cooking
 
-**It steadies egg white foams.** Fresh egg white is alkaline, at a pH of about 9. Whipping unfolds its proteins, and they bond to one another to form the films around each air bubble. If they bond too readily, the films tighten, squeeze out water and turn grainy and dry: the foam is overbeaten and collapses. A little acid lowers the pH and slows that bonding, so the foam stays elastic. It rises well, holds longer, resists overbeating and weeps less in the oven. In a test of meringues, those made with cream of tartar were the fullest and held their shape best, ahead of lemon juice or vinegar, and well ahead of none (King Arthur Baking, *How to make meringue*, 2024).
+**It steadies egg white foams.** Fresh egg white is alkaline, at a pH of about 9. Whipping unfolds its proteins, and they bond to one another to form the films around each air bubble. If they bond too readily, the films tighten, squeeze out water and turn grainy and dry: the foam is overbeaten and collapses. A little acid lowers the pH and slows that bonding, so the foam stays elastic. It rises well, holds longer, resists overbeating and weeps less in the oven. In a test of meringues, those made with cream of tartar were the fullest and held their shape best, ahead of lemon juice or vinegar, and well ahead of none.
 
 - **The dose:** 0.5 g, about ⅛ teaspoon, per egg white, added at the start of the whipping (McGee, *On Food and Cooking*, 2004).
 - **For meringue, soufflé and sponge** made from whipped whites: meringues of every kind, the whites of a ladyfinger or a chiffon cake, a soufflé.

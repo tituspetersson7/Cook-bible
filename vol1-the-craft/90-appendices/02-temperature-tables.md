@@ -227,6 +227,7 @@ Fish sets far lower than meat: its proteins turn opaque and its flakes part well
 |---|---|---|---|
 | **Salmon, trout, char** | 40–45 °C | 46–50 °C | 55 °C and above |
 | **Cod, haddock and other white fish** | 45–48 °C | 50–55 °C | 58 °C and above |
+| **Monkfish** | — | 55–58 °C: opaque and springy | 62 °C and above, tough |
 | **Halibut, turbot and firm flatfish** | 45–48 °C | 50–54 °C | 57 °C and above |
 | **Plaice and thin flatfish** | — | 50–54 °C | 57 °C and above |
 | **Tuna** | 35–45 °C, seared outside | 50 °C | 55 °C and above, dry |

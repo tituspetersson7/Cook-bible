@@ -5,7 +5,7 @@ names: {hu: lángos, en: Hungarian fried bread, sk: langoš, cs: langoš, ro: la
 type: assembly
 tradition: hungary
 region: all of Hungary; across Central Europe
-components: [ingredients/grains-pulses/wheat-flour, ingredients/raising-agents/yeast, ingredients/vegetables/roots-tubers/potato, ingredients/vegetables/alliums/garlic, ingredients/dairy/cultured-dairy, components/forcemeats/sausages/smoked-dried/kolbasz, ingredients/dairy/milk]
+components: [ingredients/grains-pulses/wheat-flour, ingredients/raising-agents/yeast, ingredients/vegetables/roots-tubers/potato, ingredients/vegetables/alliums/garlic, ingredients/dairy/cultured-dairy, ingredients/dairy/milk]
 status: done
 ---
 

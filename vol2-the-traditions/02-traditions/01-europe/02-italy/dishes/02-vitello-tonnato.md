@@ -5,7 +5,7 @@ names: {en: "veal with tuna sauce", it: "vitello tonnato"}
 type: assembly
 tradition: italy
 region: Piedmont (Lombardy)
-components: [meat/beef-veal/cuts/veal-roast, meat/beef-veal/cuts/topside, methods/boil-simmer-poach, methods/rest-hold-reheat, fish-shellfish/oily-fish/tuna, fish-shellfish/cured-preserved/anchovies, ingredients/condiments-ferments/capers]
+components: [meat/beef-veal/cuts/veal-roast, meat/beef-veal/cuts/topside, fish-shellfish/oily-fish/tuna, fish-shellfish/cured-preserved/anchovies, ingredients/condiments-ferments/capers]
 contains: [fish, egg]
 status: done
 ---
@@ -17,7 +17,7 @@ status: done
 
 **Components:**
 - Veal: a boneless piece of the leg, lean and fine-grained: the *girello* (eye of round), or the topside (→ `meat/beef-veal/cuts/veal-roast`, `meat/beef-veal/cuts/topside`).
-- Poached, in a flavoured water (→ `methods/boil-simmer-poach`), chilled and held (→ `methods/rest-hold-reheat`).
+- Poached, in a flavoured water, chilled and held.
 - Tonnato sauce: canned tuna in oil (→ `fish-shellfish/oily-fish/tuna`), anchovy (→ `fish-shellfish/cured-preserved/anchovies`), capers (→ `ingredients/condiments-ferments/capers`), mayonnaise (a plain-text component), lemon, and a little of the poaching liquid.
 
 **The authentic decisions:**

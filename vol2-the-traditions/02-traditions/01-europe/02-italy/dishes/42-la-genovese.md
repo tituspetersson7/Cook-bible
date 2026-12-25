@@ -5,7 +5,7 @@ names: {en: "onion and beef braise with pasta", it: "la genovese, ragù alla gen
 type: assembly
 tradition: italy
 region: Campania (Naples)
-components: [meat/beef-veal/cuts/silverside, ingredients/vegetables/alliums/onion, ingredients/alcohol/wine, components/pasta/cooking-dried-pasta, components/pasta/pasta-shapes, meat/beef-veal/cuts/beef-shin, ingredients/cured-meats/salame-napoli]
+components: [meat/beef-veal/cuts/silverside, ingredients/vegetables/alliums/onion, ingredients/alcohol/wine, components/pasta/cooking-dried-pasta, components/pasta/pasta-shapes]
 contains: [gluten, milk]
 status: done
 ---

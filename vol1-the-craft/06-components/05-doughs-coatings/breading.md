@@ -40,7 +40,7 @@ For 4 thin cutlets, about 600 g of meat:
 3. **Flour** it on both sides, and shake off the excess. Only a film should stay.
 4. **Egg:** draw it through the egg, and let the excess drip off.
 5. **Crumb:** lay it in the crumbs, scatter more over, and turn it. Lift it and shake it gently.
-6. **Fry at once** in hot fat (→ `methods/shallow-fry`). A breaded cutlet left to stand soaks its crumb in egg, and the crust fries flat and heavy.
+6. **Fry at once** in hot fat, shallow or deep (see below). A breaded cutlet left to stand soaks its crumb in egg, and the crust fries flat and heavy.
 
 ## Loose crumb or pressed crumb
 
@@ -51,11 +51,16 @@ How the crumb is laid on decides the crust.
 
 Neither is wrong; they're for different dishes.
 
+## Shallow or deep
+
+- **Shallow,** for anything flat: cutlets, schnitzel, fish fillets. A few centimetres of fat at 170–180 °C, turned once (→ `methods/shallow-fry`).
+- **Deep,** for anything round, thick or filled: croquettes, stuffed rice balls, a chicken Kyiv. The fat must cover it, so that the crust sets on every side at once and seals the filling in. Press the crumb on, chill the pieces for about 20 minutes to firm them, and fry a few at a time at 165–175 °C until deep golden (→ `methods/deep-fry`). A large, cold piece browns before its middle is hot: finish it in a 180 °C oven, or make it smaller. If the filling is raw, go by the probe and not by the colour.
+
 ## Critical variables
 
 - **The crumb.** Fine, dry crumbs from white bread fry into a thin, even, golden crust. Coarse homemade crumbs fry unevenly. Japanese panko is flaked, not ground, and fries lighter, shaggier and crisper. Fresh soft crumbs soak up fat.
 - **A dry surface,** floured thinly.
-- **Timing:** breaded just before frying.
+- **Timing:** breaded just before frying; only a pressed crumb on a firm piece gains from a short chill.
 - **The fat:** hot enough, 170–180 °C, and deep enough to wash over the top. The crust that should puff only does so in plenty of moving fat.
 - **Salt in the meat,** not only on it.
 

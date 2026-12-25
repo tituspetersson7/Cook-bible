@@ -23,7 +23,7 @@ A light stock made from **raw** bones (chicken, veal, or both), simmered slowly 
 
 **Gelatin is the body.** The collagen of bones, joints, skin and feet dissolves slowly into hot water as gelatin (→ `methods/braise-stew`, *Why it works*). That gelatin is what gives a stock its body, its gloss and its power to make a sauce coat a spoon. It is why the best stocks are made from joints, wings, necks and feet, not lean meat.
 
-**Gentle heat keeps it clear.** At a bare simmer, the proteins released by the bones coagulate and rise to the surface as a grey scum, which is skimmed away. At a rolling boil, they and the fat are churned into the liquid instead, and the stock turns cloudy and greasy. The long-boiled broths of East Asia do this on purpose, and are another thing entirely (→ `components/stocks/bone-broth`).
+**Gentle heat keeps it clear.** At a bare simmer, the proteins released by the bones coagulate and rise to the surface as a grey scum, which is skimmed away. At a rolling boil, they and the fat are churned into the liquid instead, and the stock turns cloudy and greasy. The long-boiled broths of East Asia do this on purpose, and are another thing entirely.
 
 **Cold water to start.** Bones started in cold water and brought up slowly release their proteins gradually, and they rise as scum rather than clouding the stock.
 
@@ -61,7 +61,7 @@ A light stock made from **raw** bones (chicken, veal, or both), simmered slowly 
 
 | Symptom | Cause | Remedy |
 |---|---|---|
-| Cloudy, greasy | Boiled | Keep it at a tremble; to rescue, clarify it (→ `components/stocks/consomme`) |
+| Cloudy, greasy | Boiled | Keep it at a tremble; to rescue, clarify it, as for a consommé |
 | Weak, watery, does not set | Too much water, too little collagen, or too short | Reduce it; next time more joints and feet, less water |
 | Sour or off | Left warm too long | Discard; cool stock quickly |
 | Too salty when reduced | Salted while making | Never salt a stock |

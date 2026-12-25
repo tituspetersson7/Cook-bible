@@ -38,7 +38,7 @@ Times are for a gentle simmer and vary widely with the age of the pulse. In a pr
 
 **Salt softens the skins.** The old rule that salt keeps beans hard is wrong. The skins of beans are held rigid by pectin bound with calcium and magnesium; sodium takes their place and loosens it. Beans soaked in salted water, about 10 g of salt to a litre, come out with softer skins, burst less, and are seasoned through. Salting the cooking water does the same, more slowly.
 
-**Acid and calcium harden them.** Acid stabilises the cell walls and stops them softening; calcium cross-links their pectin and does the same (Science Buddies, *Bean Softening: Cooking Liquids*, n.d.). Beans cooked with tomato, wine, vinegar or molasses from the start, or in very hard water, can stay hard however long they cook. So **acid goes in once the beans are tender,** and in hard-water districts a little bottled or softened water helps.
+**Acid and calcium harden them.** Acid stabilises the cell walls and stops them softening; calcium cross-links their pectin and does the same. Beans cooked with tomato, wine, vinegar or molasses from the start, or in very hard water, can stay hard however long they cook. So **acid goes in once the beans are tender,** and in hard-water districts a little bottled or softened water helps.
 
 **Baking soda softens them, at a cost.** A pinch of bicarbonate, about a quarter of a teaspoon per litre, makes the water alkaline, which dissolves the cell walls and speeds softening greatly. Too much turns them mushy and gives a soapy taste. It is a rescue for old or stubborn pulses, not a habit.
 

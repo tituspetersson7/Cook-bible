@@ -5,7 +5,7 @@ names: {en: "orecchiette with turnip tops"}
 type: assembly
 tradition: italy
 region: Puglia
-components: [components/pasta/fresh-semolina-pasta, components/pasta/cooking-dried-pasta, ingredients/vegetables/brassicas/turnip-tops, fish-shellfish/cured-preserved/anchovies, components/forcemeats/sausages/fresh/salsiccia, ingredients/vegetables/alliums/garlic, ingredients/spices/chilli, ingredients/fats-oils/olive-oil]
+components: [components/pasta/fresh-semolina-pasta, components/pasta/cooking-dried-pasta, ingredients/vegetables/brassicas/turnip-tops, fish-shellfish/cured-preserved/anchovies, ingredients/vegetables/alliums/garlic, ingredients/spices/chilli, ingredients/fats-oils/olive-oil]
 status: done
 ---
 

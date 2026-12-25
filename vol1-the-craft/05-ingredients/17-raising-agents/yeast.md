@@ -28,7 +28,7 @@ The quantities are small. 180 g of glucose gives 2 mol of carbon dioxide, about 
 | **Instant dry** | Fine granules; stirred straight into the flour | 5% / 95% | *torrjäst* |
 | **Osmotolerant** | A strain for doughs rich in sugar and short of water | as the form it is sold in | *jäst för söta degar* |
 
-The water and solids are BakerPedia's, in its article on baker's yeast; the osmotolerant strain, built for enriched doughs, is King Arthur Baking's (*Yeast*). Swedish packets say only *torrjäst*; the instruction printed on the packet shows which kind it is. Kronjäst's is stirred into the flour, which is how instant yeast is used.
+Many packets say only *dry yeast*; the instruction printed on them shows which kind it is. One that is stirred straight into the flour is instant.
 
 ## Behaviour in cooking
 
@@ -36,18 +36,18 @@ The water and solids are BakerPedia's, in its article on baker's yeast; the osmo
 
 | Temperature | What the yeast does |
 |---|---|
-| About 10 °C | Slow. Kronjäst has its fresh yeast dissolved in liquid at about 10 °C for a cold fermentation (its page for *Jäst för söta degar*) |
+| About 10 °C | Slow: the liquid for a cold fermentation |
 | 24–26 °C | A steady, unhurried rise, and the pace at which flavour develops |
 | 25–30 °C | The best temperature for the yeast's growth (TU Hamburg) |
-| 30–35 °C and above | The fastest fermentation: King Arthur gives 30–35 °C, "or even higher", for commercial yeast, and says this is too fast for flavour |
+| 30–35 °C and above | The fastest fermentation, and too fast for flavour |
 | Above 35 °C | Heat stress; enzymes begin to lose their shape (TU Hamburg) |
-| 60 °C | The yeast is inactivated (BakerPedia) |
+| 60 °C | The yeast is inactivated |
 
-The sources disagree about the peak: BakerPedia puts the fastest activity at 40–50 °C. It does not matter in the kitchen, because no dough is raised there. The ceiling matters. A liquid at 35–37 °C, finger-warm, is warm enough to wake the yeast and far below the temperatures that harm it.
+Figures for the peak differ, and some put it as high as 40–50 °C. It does not matter in the kitchen, because no dough is raised there. The ceiling matters. A liquid at 35–37 °C, finger-warm, is warm enough to wake the yeast and far below the temperatures that harm it.
 
-**Salt and sugar slow it.** Both draw water out of the yeast cell by osmosis (King Arthur). At the 2% of the flour's weight that a dough carries, salt slows the rise a little. Sugar slows it once it passes 10% of the dough (King Arthur); Kronjäst puts the point at which its sweet-dough yeast is wanted lower, at more than 2.5 tablespoons of sugar to 14 dl of flour, which is about 4% of the flour's weight.
+**Salt and sugar slow it.** Both draw water out of the yeast cell by osmosis. At the 2% of the flour's weight that a dough carries, salt slows the rise a little. Sugar slows it once it passes 10% of the dough; a sweet-dough yeast is worth having sooner, from about 4% of the flour's weight.
 
-**More yeast and more warmth shorten the rise, but not in proportion.** A dough raised fast on much yeast tastes mainly of yeast; a slower rise in a cool place gives flavour (King Arthur). The amounts on a card are starting points for a rise of the stated length at the stated temperature. The dough, not the clock, says when it is ready: it has doubled.
+**More yeast and more warmth shorten the rise, but not in proportion.** A dough raised fast on much yeast tastes mainly of yeast; a slower rise in a cool place gives flavour. The amounts on a card are starting points for a rise of the stated length at the stated temperature. The dough, not the clock, says when it is ready: it has doubled.
 
 Yeast asks for little. Warmth, but not heat; a little food; and time.
 
@@ -57,7 +57,7 @@ The cells are the same; only the water around them differs. Fresh yeast is 30% s
 
 > *m*dry / *m*fresh = 0.30 / 0.95 = 0.32
 
-which is close to the 0.33 that King Arthur gives for instant yeast. Active dry needs about 20% more than instant (as the bakers' tables collected by The Fresh Loaf's *Yeast conversions* and Etherwork's *Yeast Equivalents – AGAIN* give it), and 0.33 × 1.2 = 0.40.
+which is close to the 0.33 commonly given for instant yeast. Active dry needs about 20% more than instant, and 0.33 × 1.2 = 0.40.
 
 | Form | Multiply the fresh weight by | 20 g fresh | 50 g fresh | To go back |
 |---|---|---|---|---|
@@ -67,9 +67,9 @@ which is close to the 0.33 that King Arthur gives for instant yeast. Active dry 
 
 Between the two dry yeasts: instant = 0.83 × active dry, and active dry = 1.2 × instant.
 
-**The ratios scatter.** Published values run from 0.4 to 0.67 of the fresh weight for active dry, and from 0.25 to 0.4 for instant (the same collected tables). The figures above are King Arthur's, and near the middle. An error of a quarter either way changes the length of the rise more than the bread. Where the packet prints its own ratio, follow that (King Arthur).
+**The ratios scatter.** Published values run from 0.4 to 0.67 of the fresh weight for active dry, and from 0.25 to 0.4 for instant. The figures above are near the middle. An error of a quarter either way changes the length of the rise more than the bread. Where the packet prints its own ratio, follow that.
 
-**The water that goes with fresh yeast.** Fresh yeast is 70% water: 20 g carries 14 g of it, and only the 6 g of solid yeast needs replacing. When dry yeast takes the place of fresh, add back the water that went with it, 14 g for every 20 g of fresh. King Arthur notes that most manufacturers advise the same, to keep the dough's yield. The hydration figures on the cards leave out the yeast's own water.
+**The water that goes with fresh yeast.** Fresh yeast is 70% water: 20 g carries 14 g of it, and only the 6 g of solid yeast needs replacing. When dry yeast takes the place of fresh, add back the water that went with it, 14 g for every 20 g of fresh. Most manufacturers advise the same, to keep the dough's yield. The hydration figures on the cards leave out the yeast's own water.
 
 **Worked examples.**
 
@@ -78,22 +78,22 @@ Between the two dry yeasts: instant = 0.83 × active dry, and active dry = 1.2 �
 - A 14 g sachet of instant yeast stands, by the table, for about 42 g of fresh (14 ÷ 0.33).
 - A lángos dough asks for 20 g of fresh yeast to 500 g of flour: 8 g of active dry, or 6.6 g of instant, and 14 g more milk.
 
-Weigh yeast; spoons are unreliable. A level teaspoon of dry yeast is about 3 g, and varies with the size of the granule (Beranbaum's 2 teaspoons weigh 6.4 g in the Etherwork table).
+Weigh yeast; spoons are unreliable. A level teaspoon of dry yeast is about 3 g, and varies with the size of the granule.
 
 ## Handling
 
-1. **Fresh yeast.** Crumble it into lukewarm liquid, 35–37 °C, and stir until dissolved (Kronjäst's own instruction, "finger-warm", about 37 °C). With a pinch of sugar in the liquid, it foams within about 10 minutes if it is alive. For a cold, slow rise, dissolve it in liquid at about 10 °C instead.
-2. **Active dry yeast.** It must be hydrated in warm water before it goes into the dough (King Arthur). The figure of 43 °C for 10 minutes, quoted at The Fresh Loaf from the American Association of Cereal Chemists, is a sound one: stir it into warm water at 40–43 °C, leave it for 10 minutes, and count that water as part of the dough's water.
-3. **Instant yeast.** Stir it into the flour and add the liquid after; Kronjäst's torrjäst is used this way (its page for *Torrjäst Matbröd*), mixed into the flour and left about 10 minutes before the finger-warm liquid goes in. It dislikes ice: if the liquid is cold, mix the dough for a minute or two before the yeast goes in (King Arthur).
+1. **Fresh yeast.** Crumble it into lukewarm liquid, 35–37 °C, and stir until dissolved. With a pinch of sugar in the liquid, it foams within about 10 minutes if it is alive. For a cold, slow rise, dissolve it in liquid at about 10 °C instead.
+2. **Active dry yeast.** It must be hydrated in warm water before it goes into the dough. Stir it into warm water at 40–43 °C, leave it for 10 minutes, and count that water as part of the dough's water.
+3. **Instant yeast.** Stir it into the flour and add the finger-warm liquid after. It dislikes ice: if the liquid is cold, mix the dough for a minute or two before the yeast goes in.
 4. **Keep it from heat.** Hot milk, a hot potato, a warm bowl on a warm oven: any of these can carry the yeast to its ceiling. Let scalded milk and boiled potato cool to lukewarm before the yeast meets them.
 5. **Keep it from undissolved salt.** Salt draws water out of the cells it touches. Put the salt in the flour, where it spreads, and do not crumble yeast onto a heap of it.
 6. **Test doubtful yeast.** Stir a pinch into 100 ml of lukewarm water with half a teaspoon of sugar. If a foam does not rise in 10 minutes, the yeast is dead, and no amount of waiting will change that.
 
 ## Buying and storing
 
-- **Fresh yeast** comes in Swedish shops as a 50 g block, in two kinds: *för matbröd*, for bread, and *för söta degar*, for sweet doughs (Jästbolaget's product page). For a dough with little sugar, the bread yeast is the right one.
-- **Fresh yeast keeps cold.** Kronjäst says to keep it between 0 °C and 8 °C, and the colder the better; BakerPedia gives 2–3 weeks under refrigeration. It should be pale, firm and clean-smelling, and break with a clean edge. Yeast that has gone brown, soft or sharp-smelling is finished. It can be frozen in portions; thawed, it is weaker, and runs soft, so use it the same day and give the dough more time.
-- **Dry yeast** comes in sachets: Kronjäst's *Torrjäst Matbröd* is 14 g, two to a pack. Unopened and sealed, it keeps about a year (BakerPedia, for vacuum-packed dry yeast); keep it cool and dry, and once opened, closed and cold.
+- **Fresh yeast** comes in Swedish shops as a 50 g block, in two kinds: *för matbröd*, for bread, and *för söta degar*, for sweet doughs. For a dough with little sugar, the bread yeast is the right one.
+- **Fresh yeast keeps cold.** Keep it between 0 °C and 8 °C, the colder the better, for 2–3 weeks. It should be pale, firm and clean-smelling, and break with a clean edge. Yeast that has gone brown, soft or sharp-smelling is finished. It can be frozen in portions; thawed, it is weaker, and runs soft, so use it the same day and give the dough more time.
+- **Dry yeast** comes in sachets, usually of 7–14 g. Unopened and sealed, it keeps about a year; keep it cool and dry, and once opened, closed and cold.
 
 ## Failure modes
 

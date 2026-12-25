@@ -26,7 +26,7 @@ Sweet peppers are the fruits of *Capsicum annuum*, the same species as many chil
 
 ### The Hungarian peppers
 
-*TV* stands for *tölteni való*, "for stuffing" (Wikipedia, *Hungarian wax pepper*, n.d.). The **TV paprika** is the pepper of Hungarian cooking: pale yellow-green, wide and mild, used for stuffed peppers, *lecsó* and the pepper in a stew. "Hungarian wax pepper" in English covers a family, and not all of it is mild: the type ranges from about 1,000 to 15,000 Scoville units (Wikipedia, as above), and a hot variety such as the Bogyiszlói looks much like the TV paprika, so taste a corner when the pepper is not known. Outside Hungary the usual stand-in is a yellow or pale green bell pepper, or a blend of yellow bell with a mild frying pepper such as banana or cubanelle.
+*TV* stands for *tölteni való*, "for stuffing". The **TV paprika** is the pepper of Hungarian cooking: pale yellow-green, wide and mild, used for stuffed peppers, *lecsó* and the pepper in a stew. "Hungarian wax pepper" in English covers a family, and not all of it is mild: the type ranges from about 1,000 to 15,000 Scoville units, and a hot variety such as the Bogyiszlói looks much like the TV paprika, so taste a corner when the pepper is not known. Outside Hungary the usual stand-in is a yellow or pale green bell pepper, or a blend of yellow bell with a mild frying pepper such as banana or cubanelle.
 
 **Chilli peppers** are fruits of the same genus, but this book treats them as a spice, since their function is heat. Sweet peppers belong here.
 

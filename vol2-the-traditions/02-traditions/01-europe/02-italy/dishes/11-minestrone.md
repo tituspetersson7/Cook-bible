@@ -5,7 +5,7 @@ names: {en: "Italian vegetable soup", it: "minestrone"}
 type: assembly
 tradition: italy
 region: all Italy; Liguria, Lombardy and Romagna are the best known
-components: [components/aromatic-bases/soffritto, ingredients/grains-pulses/pulses, ingredients/vegetables/roots-tubers/potato, ingredients/vegetables/fruiting-vegetables/courgette, ingredients/vegetables/brassicas/cabbage, ingredients/fats-oils/olive-oil, components/sauces/uncooked/pesto]
+components: [components/aromatic-bases/soffritto, ingredients/grains-pulses/pulses, ingredients/vegetables/roots-tubers/potato, ingredients/vegetables/fruiting-vegetables/courgette, ingredients/vegetables/brassicas/cabbage, ingredients/fats-oils/olive-oil]
 contains: [milk, gluten (from the pasta)]
 status: done
 ---

@@ -47,7 +47,7 @@ status: done
 
 **Variants:**
 - **Pizza alla pala:** the same dough stretched thin and long on a wooden peel, baked directly on the oven floor.
-- **Focaccia genovese:** the family cousin, with a brine of oil and water poured over the dimpled dough and flaky salt (link focaccia-genovese).
+- **Focaccia genovese:** the family cousin, with a brine of oil and water poured over the dimpled dough and flaky salt (→ `traditions/europe/italy/dishes/focaccia-genovese`).
 - **Pinsa:** a modern oval pizza of a very wet dough of wheat, rice and soy flours, fermented two or three days.
 
 **Common liberties, and what they cost:**

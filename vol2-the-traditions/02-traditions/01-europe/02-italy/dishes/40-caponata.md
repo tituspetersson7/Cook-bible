@@ -5,7 +5,7 @@ names: {en: "Sicilian sweet-and-sour aubergine", it: "caponata", scn: "capunata"
 type: assembly
 tradition: italy
 region: Sicily (Palermo)
-components: [ingredients/vegetables/fruiting-vegetables/aubergine, ingredients/vegetables/stems-shoots/celery, ingredients/vegetables/alliums/onion, ingredients/vegetables/fruiting-vegetables/tomato, ingredients/condiments-ferments/olives, ingredients/condiments-ferments/capers, ingredients/condiments-ferments/vinegar, ingredients/sweeteners/sweeteners, ingredients/fats-oils/olive-oil, methods/shallow-fry]
+components: [ingredients/vegetables/fruiting-vegetables/aubergine, ingredients/vegetables/stems-shoots/celery, ingredients/vegetables/alliums/onion, ingredients/vegetables/fruiting-vegetables/tomato, ingredients/condiments-ferments/olives, ingredients/condiments-ferments/capers, ingredients/condiments-ferments/vinegar, ingredients/sweeteners/sweeteners, ingredients/fats-oils/olive-oil]
 contains: []
 status: done
 ---
@@ -16,7 +16,7 @@ status: done
 **Lineage:** Sicily, where the island's Arab centuries left sugar cane and the taste for sweet with sour, the *agrodolce* that runs through its cooking. The name is usually traced to the *caupona,* the sailors' tavern, and an older caponata may have been made with fish; the aubergine version became the Sicilian standard, and the dish of the Sicilian summer. Every town has its own: Palermo's is the best known, and the one set out here. It is served as an antipasto, a *contorno* beside meat or fish, or a meal with bread.
 
 **Components:**
-- Aubergine (→ `ingredients/vegetables/fruiting-vegetables/aubergine`), cubed and fried in olive oil (→ `ingredients/fats-oils/olive-oil`, `methods/shallow-fry`).
+- Aubergine (→ `ingredients/vegetables/fruiting-vegetables/aubergine`), cubed and fried in olive oil (→ `ingredients/fats-oils/olive-oil`).
 - Celery (→ `ingredients/vegetables/stems-shoots/celery`) and onion (→ `ingredients/vegetables/alliums/onion`).
 - Tomato (→ `ingredients/vegetables/fruiting-vegetables/tomato`), as passata or a little paste loosened with water.
 - Green olives (→ `ingredients/condiments-ferments/olives`) and capers (→ `ingredients/condiments-ferments/capers`) rinsed from brine.

@@ -5,7 +5,7 @@ names: {en: "bruschetta and crostini", it: "bruschetta, fettunta, crostini"}
 type: assembly
 tradition: italy
 region: Central Italy (Lazio, Tuscany, Umbria)
-components: [ingredients/grains-pulses/bread, ingredients/fats-oils/olive-oil, ingredients/vegetables/alliums/garlic, methods/grill-broil]
+components: [ingredients/grains-pulses/bread, ingredients/fats-oils/olive-oil, ingredients/vegetables/alliums/garlic]
 status: done
 ---
 
@@ -17,7 +17,7 @@ status: done
 **Components:**
 - Bread: a dense, open, stale country loaf (→ `ingredients/grains-pulses/bread`), cut 1.5–2 cm thick for bruschetta, 0.7–1 cm and in rounds or halves for crostini.
 - Raw garlic (→ `ingredients/vegetables/alliums/garlic`) and olive oil (→ `ingredients/fats-oils/olive-oil`); here the oil is tasted raw, so it should be a good one.
-- Toasted over a fire, under a grill or on a ridged pan (→ `methods/grill-broil`).
+- Toasted over a fire, under a grill or on a ridged pan.
 
 **The authentic decisions:**
 - **Charred, not browned.** The bread is grilled until it is dark at the ridges and dry through its outer third, so that it holds oil without going soft.

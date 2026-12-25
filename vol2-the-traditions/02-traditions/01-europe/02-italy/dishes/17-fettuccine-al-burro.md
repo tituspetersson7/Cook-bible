@@ -5,7 +5,7 @@ names: {en: "fettuccine with butter and Parmigiano"}
 type: assembly
 tradition: italy
 region: Lazio (Rome)
-components: [components/pasta/fresh-egg-pasta, ingredients/dairy/butter, components/sauces/protein-thickened/cheese-and-starch-water, ingredients/dairy/cheese/parmigiano-reggiano, components/sauces/infused-fats/brown-butter]
+components: [components/pasta/fresh-egg-pasta, ingredients/dairy/butter, components/sauces/protein-thickened/cheese-and-starch-water, ingredients/dairy/cheese/parmigiano-reggiano]
 status: done
 ---
 

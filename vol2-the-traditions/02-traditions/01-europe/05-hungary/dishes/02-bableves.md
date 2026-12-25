@@ -54,7 +54,7 @@ From there, it is your choice. More beans, and it grows thick, starchy and filli
 8. **Add the csipetke** for the last 3–5 minutes.
 9. **Finish:** season with salt and pepper, sharpen with a dash of vinegar if you like, and serve with sour cream, stirred into each bowl or set on the table. Hot paprika or chilli on the side.
 
-**Why the order matters:** beans soften slowly, or not at all, in acid, which stiffens their cell walls (Science Buddies, *Bean Softening: Cooking Liquids*, n.d.). The vinegar and the sour cream therefore come at the end, once the beans are tender. Salt does not harden beans, whatever the old saying; it is held back only because the smoked pork salts the soup by itself, and you cannot judge how much more it needs until the end. Sour cream boiled in the soup curdles; stir it in off the heat, tempered with a little of the hot soup first, or add it in the bowl.
+**Why the order matters:** beans soften slowly, or not at all, in acid, which stiffens their cell walls. The vinegar and the sour cream therefore come at the end, once the beans are tender. Salt does not harden beans, whatever the old saying; it is held back only because the smoked pork salts the soup by itself, and you cannot judge how much more it needs until the end. Sour cream boiled in the soup curdles; stir it in off the heat, tempered with a little of the hot soup first, or add it in the bowl.
 
 **Variants:**
 

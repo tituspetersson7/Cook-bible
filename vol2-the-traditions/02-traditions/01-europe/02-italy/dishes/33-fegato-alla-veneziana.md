@@ -5,7 +5,7 @@ names: {en: Venetian liver and onions, it: "fegato alla veneziana, figà a la ve
 type: assembly
 tradition: italy
 region: the Veneto (Venice)
-components: [meat/beef-veal/offal/calf-liver, ingredients/vegetables/alliums/onion, components/starches-dumplings/polenta, ingredients/fats-oils/olive-oil, ingredients/dairy/butter, ingredients/alcohol/wine, meat/beef-veal/offal/beef-liver]
+components: [meat/beef-veal/offal/calf-liver, ingredients/vegetables/alliums/onion, components/starches-dumplings/polenta, ingredients/fats-oils/olive-oil, ingredients/dairy/butter, ingredients/alcohol/wine]
 status: done
 ---
 

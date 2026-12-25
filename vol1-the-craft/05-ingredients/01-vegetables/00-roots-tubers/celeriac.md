@@ -18,7 +18,7 @@ Celeriac is the same species as celery, *Apium graveolens*, grown for the swolle
 
 ## Behaviour in cooking
 
-**It browns when cut.** Cut and peeled, the flesh darkens within minutes, as an enzyme in it turns its phenolic compounds brown in the air. Acid slows the enzyme (TUHH, *Lemon Explanation*, n.d.): keep cut celeriac in water with a squeeze of lemon, or toss it in lemon juice, until it goes into the pot or the dressing.
+**It browns when cut.** Cut and peeled, the flesh darkens within minutes, as an enzyme in it turns its phenolic compounds brown in the air. Acid slows the enzyme: keep cut celeriac in water with a squeeze of lemon, or toss it in lemon juice, until it goes into the pot or the dressing.
 
 **Dense, and slow to cook.** Its flesh is firmer than potato or parsnip, so in a pot with other roots it is cut smaller, to be tender at the same time.
 

@@ -86,7 +86,7 @@ Durum has its own table: *semola* (ash at most 0.90%, protein at least 10.5%) is
 
 ### By strength: protein
 
-Protein sets how much gluten a flour can make. King Arthur Baking's own figures show the spread (*Protein percentage in flour: Why it matters*, 2023):
+Protein sets how much gluten a flour can make. Typical figures show the spread:
 
 | Flour | Protein | Character |
 |---|---|---|
@@ -97,7 +97,7 @@ Protein sets how much gluten a flour can make. King Arthur Baking's own figures 
 | High-gluten flour | 14.2% | Very strong: bagels, pizza bases |
 | Whole wheat | 13.2% | High protein, but the bran weakens the gluten |
 
-These are one company's guaranteed values; other brands drift more.
+These are typical values, and brands differ: read the packet.
 
 Three cautions. **Protein is not gluten:** it is the raw material, and gluten exists only once the flour is wetted and worked. **Quality counts as well as quantity:** two flours with the same protein can behave differently. Italian packs carry a strength figure, **W**, measured by inflating a disc of test dough into a bubble until it bursts; the higher it is, the stronger the flour. **Type is not strength:** the "00" on a bag tells you the flour is fine and white, not how strong it is. The 00 for fresh pasta and cakes is a soft flour, and the 00 for pizza is a strong one.
 
@@ -153,7 +153,7 @@ Much of the wheat cooking of Asia, North Africa and the Middle East starts from 
 | Treatment | What it does to the flour | Used for |
 |---|---|---|
 | **Scalding:** hot water, 55–95 °C, mixed into the flour | Gelatinises the starch, more completely the hotter the water; the gluten proteins also change their structure with temperature, the starch effect steepest above 75 °C (Li, Lü and Huang's *Effect of Hot-Water Temperature on Mesoscopic Characteristics of Wheat Dough*, *Food Science*, 2021). The dough is softer, more pliable and less elastic, and the gelled starch adds tenderness | Dumpling wrappers, steamed or fried; some flatbreads. For a compromise, scald only part of the flour. In a low-gluten flour such as rye or buckwheat, scalding gives the starch benefit with little to lose |
-| **Pre-gelatinising a part:** about 1 part flour cooked with 5 of liquid to 65 °C, until it thickens to an opaque paste (*tangzhong*); or 1 part with 1 of boiling water (*yudane*) | The gelled starch holds more water, so the finished bread is softer and stays soft longer. The paste is typically 4–7% of the dough's total flour (King Arthur Baking) | Soft milk breads and rolls |
+| **Pre-gelatinising a part:** about 1 part flour cooked with 5 of liquid to 65 °C, until it thickens to an opaque paste (*tangzhong*); or 1 part with 1 of boiling water (*yudane*) | The gelled starch holds more water, so the finished bread is softer and stays soft longer. The paste is typically 4–7% of the dough's total flour | Soft milk breads and rolls |
 | **Alkali:** a carbonate (*kansui*) at about 1% | Stiffens the dough: in a test of noodle dough, 1% of a sodium–potassium carbonate mix raised its stiffness, though less than caustic soda did, while 1% salt changed it little. The paper cites a pH of 9.8 or more for such doughs (Edwards and colleagues' *Oriental Noodle Dough Rheology*, *Cereal Chemistry*, 1996). It also turns the flour's natural pigments yellow, and gives the springy, firm bite | Ramen, hand-pulled and other alkaline noodles. Use food-grade carbonate only |
 | **Salt in quantity** | Tightens the gluten far beyond the 2% of a bread dough: dense, springy, elastic | Thick, chewy wheat noodles |
 | **Starch alone:** wheat starch, usually with a root starch such as tapioca or potato, scalded | No gluten at all; the scalded starch sets to a cohesive, pliable, translucent gel. Wheat starch gives it body and handling; the root starch gives the clarity | Translucent dumpling wrappers |

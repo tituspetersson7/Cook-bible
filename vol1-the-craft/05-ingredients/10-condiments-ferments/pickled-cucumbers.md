@@ -47,7 +47,7 @@ A cucumber is low in acid, between pH 5.1 and 5.8 (Clemson Home & Garden Informa
 2. **Brine.** Dissolve the salt in the water.
 3. **Pack.** Put half the dill and garlic in the jar, pack the cucumbers in tightly, and put the rest of the dill and garlic on top.
 4. **Cover** with the brine, and weigh the cucumbers down so that every one is under it, with about 2.5 cm of brine above (Clemson, *Dill Pickles & Sauerkraut*). A small plate or a jar of water does it.
-5. **Ferment** with the lid loose or a cloth over the jar, never sealed, at 20–25 °C and out of direct sun, which can ferment them too far and soften them (Origo, *Ezen múlik, hogy igazán roppanós lesz-e a kovászos uborka* (2026)). Taste from the third day.
+5. **Ferment** with the lid loose or a cloth over the jar, never sealed, at 20–25 °C and out of direct sun, which can ferment them too far and soften them. Taste from the third day.
 6. **Chill.** When they are as sour as you like, put the jar in the refrigerator. Remove any scum from the top. Eat them while they are crisp.
 
 ### Recipe 2: vinegar pickles

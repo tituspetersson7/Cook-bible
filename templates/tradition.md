@@ -17,6 +17,6 @@ status: draft
 - Starches:
 - Favoured methods:
 - Structure of a meal:
-## The pantry (and Swedish substitutes)
+## The pantry, and what can stand in
 ## Regional variants
 ## The canon (see `dishes/`)

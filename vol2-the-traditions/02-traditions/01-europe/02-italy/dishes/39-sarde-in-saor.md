@@ -5,7 +5,7 @@ names: {en: "sweet-and-sour sardines", it: "sarde in saor", vec: "sardele in sa�
 type: assembly
 tradition: italy
 region: Veneto (Venice)
-components: [fish-shellfish/oily-fish/sardines, ingredients/vegetables/alliums/onion, ingredients/fats-oils/olive-oil, ingredients/condiments-ferments/vinegar, ingredients/nuts-seeds/pine-nuts, methods/shallow-fry]
+components: [fish-shellfish/oily-fish/sardines, ingredients/vegetables/alliums/onion, ingredients/fats-oils/olive-oil, ingredients/condiments-ferments/vinegar, ingredients/nuts-seeds/pine-nuts]
 contains: [fish, gluten]
 status: done
 ---
@@ -16,7 +16,7 @@ status: done
 **Lineage:** *saor* is the Venetian word for flavour, and the dish is the sailors' way of keeping fish. Fried fish, covered in an acid dressing of onions and vinegar, lasts days without ice; the earliest written mentions are from the fourteenth century. Venice, the spice port of Europe, gave the dish its character: cloves, peppercorns and coriander seed in the onions, and, once it reached the tables of the wealthy, raisins and pine nuts. It is made above all for the *Festa del Redentore* in July, which marks the end of the plague of 1575–77, and the saying goes *al Redentor prepara il saor*. Today it is a staple of the *bacari,* the wine bars, eaten standing, on bread, with a glass of white wine.
 
 **Components:**
-- Fresh sardines (→ `fish-shellfish/oily-fish/sardines`), gutted, headed and floured, and fried (→ `methods/shallow-fry`).
+- Fresh sardines (→ `fish-shellfish/oily-fish/sardines`), gutted, headed and floured, and fried.
 - A great deal of white onion (→ `ingredients/vegetables/alliums/onion`), sliced thin: twice the weight of the fish. In Venice, the onions of Chioggia.
 - Olive oil (→ `ingredients/fats-oils/olive-oil`) for the onions, and white wine vinegar (→ `ingredients/condiments-ferments/vinegar`).
 - Pine nuts (→ `ingredients/nuts-seeds/pine-nuts`) and raisins.

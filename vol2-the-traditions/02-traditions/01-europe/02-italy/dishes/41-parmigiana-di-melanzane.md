@@ -5,7 +5,7 @@ names: {en: "baked aubergine with tomato and cheese", it: "parmigiana di melanza
 type: assembly
 tradition: italy
 region: Campania (Naples); Sicily
-components: [ingredients/vegetables/fruiting-vegetables/aubergine, components/sauces/puree-bodied/tomato-sauces, ingredients/dairy/cheese/mozzarella, ingredients/dairy/cheese/parmigiano-reggiano, ingredients/herbs/basil, ingredients/fats-oils/olive-oil, methods/shallow-fry]
+components: [ingredients/vegetables/fruiting-vegetables/aubergine, components/sauces/puree-bodied/tomato-sauces, ingredients/dairy/cheese/mozzarella, ingredients/dairy/cheese/parmigiano-reggiano, ingredients/herbs/basil, ingredients/fats-oils/olive-oil]
 contains: [milk]
 status: done
 ---
@@ -16,7 +16,7 @@ status: done
 **Lineage:** Naples and Sicily both claim it, and both have made it for centuries; it appears in Neapolitan cookbooks of the early nineteenth century. The name almost certainly does not come from Parma. The likeliest origin is the Sicilian *parmiciana,* the slats of a louvred shutter, which the overlapping layers of aubergine resemble; the Parmigiano that most versions now carry may have strengthened the name. The Neapolitan version, set out here, uses fior di latte and Parmigiano; the Sicilian uses caciocavallo or pecorino. In Naples it is a dish of the summer Sunday and of the beach, eaten warm or at room temperature, and better the next day.
 
 **Components:**
-- Aubergines (→ `ingredients/vegetables/fruiting-vegetables/aubergine`), sliced, salted and fried in olive oil (→ `ingredients/fats-oils/olive-oil`, `methods/shallow-fry`).
+- Aubergines (→ `ingredients/vegetables/fruiting-vegetables/aubergine`), sliced, salted and fried in olive oil (→ `ingredients/fats-oils/olive-oil`).
 - A simple tomato sauce with basil (→ `components/sauces/puree-bodied/tomato-sauces`, `ingredients/herbs/basil`).
 - *Fior di latte* mozzarella, drained (→ `ingredients/dairy/cheese/mozzarella`), and Parmigiano Reggiano (→ `ingredients/dairy/cheese/parmigiano-reggiano`).
 

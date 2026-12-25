@@ -42,13 +42,15 @@ It tapers from a thick **head** through the even **centre,** the *chateaubriand*
 
 Whole-muscle beef: bacteria live only on the surface, so it is safe served rare. The scale of doneness, from blue to well done, is in the appendix (→ `appendices/temperature-tables`, *Doneness: meat*).
 
+**Served raw,** it relies on the same fact, and only a whole, intact piece will do. Mince, and meat that has been needled or injected, carry the surface into the middle and are not safe raw (Livsmedelsverket, *Råbiff – finns säker tillredningsmetod?* (2018)). Buy it fresh, as one piece, and keep it below 4 °C. Trim off the outer millimetre, then slice or chop it with a clean knife on a clean board, just before serving. Some risk always remains, so raw beef is not for young children, the old, the pregnant, or anyone whose immunity is weak.
+
 Fillet is at its best **rare to medium-rare.** Being lean, it dries above medium. Pull it a few degrees early; a whole fillet rises 3–5 °C as it rests.
 
 ## Methods
 
 - **Ideal: steaks, seared,** 3–5 cm thick, in a very hot pan, then finished with butter, thyme and garlic over a lower heat, basting; thick steaks finished in the oven (→ `methods/sear-saute`).
 - **Ideal: roasted whole,** seared all over, then into a 180–200 °C oven to the target, or low first and seared at the end, for an even pink (→ `methods/roast`).
-- **Good: raw,** chopped by knife or sliced paper-thin from a chilled piece, at its freshest (→ `methods/pound-grind`, *Safety*).
+- **Good: raw,** chopped by knife or sliced paper-thin from a piece firmed in the freezer, at its freshest, by the rules under *Doneness and safety*.
 - **Good: sous vide,** at 52–55 °C for 1–3 hours, then seared hard (→ `methods/sous-vide`).
 - **Good: wrapped in pastry** and baked, which protects it and brings fat to it.
 - **Avoid: braising or stewing,** and **well done.** No collagen to reward slow cooking; only dryness.

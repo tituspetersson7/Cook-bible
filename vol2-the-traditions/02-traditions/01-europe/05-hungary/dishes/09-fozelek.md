@@ -5,7 +5,7 @@ names: {hu: főzelék, en: Hungarian vegetable stew}
 type: assembly
 tradition: hungary
 region: all of Hungary
-components: [components/sauces/starch-thickened/roux, ingredients/dairy/cultured-dairy, components/forcemeats/sausages/smoked-dried/kolbasz]
+components: [components/sauces/starch-thickened/roux, ingredients/dairy/cultured-dairy]
 status: done
 ---
 

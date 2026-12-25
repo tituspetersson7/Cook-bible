@@ -16,13 +16,13 @@ status: done
 
 **Components:**
 - Spaghetti, cooked in salted water, pulled early, finished in the pan.
-- The sauce: olive oil infused with garlic and chilli, emulsified with the starch water (→ `components/sauces/emulsion/oil-and-starch-water`, `ingredients/fats-oils/olive-oil`, `ingredients/vegetables/alliums/garlic`).
+- The sauce: olive oil infused with garlic and chilli, emulsified with the starch water (→ `components/sauces/emulsion/oil-and-starch-water`, `ingredients/fats-oils/olive-oil`, `ingredients/vegetables/alliums/garlic`, `ingredients/spices/chilli`).
 
 **The authentic decisions:**
 - **Spaghetti,** or the thicker spaghettoni or linguine. A long, round strand, for a sauce that coats rather than fills.
 - **Extra virgin olive oil,** generous, with a thread of raw oil to finish.
 - **Garlic sliced,** or lightly crushed and lifted out, never minced to a paste. Cooked slowly to pale gold, **never brown.**
-- **Dried chilli,** *peperoncino*, not fresh (→ `ingredients/spices/chilli`).
+- **Dried chilli,** *peperoncino*, not fresh.
 - **No cheese.** That is the rule of the dish, and of the oil-and-garlic pastas of the south generally.
 - **The sauce is an emulsion,** not oil poured over pasta. The starch water and the toss in the pan are what make it a dish.
 - **Parsley** divides purists: some insist, some forbid. Either is defensible; it is not a deviation.

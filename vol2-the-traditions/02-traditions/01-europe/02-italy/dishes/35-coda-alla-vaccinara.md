@@ -5,7 +5,7 @@ names: {en: "oxtail, butcher's style", it: "coda alla vaccinara"}
 type: assembly
 tradition: italy
 region: Lazio (Rome, Testaccio)
-components: [meat/beef-veal/cuts/oxtail, methods/braise-stew, ingredients/cured-meats/guanciale-pancetta, components/sauces/puree-bodied/tomato-sauces, ingredients/vegetables/stems-shoots/celery, ingredients/alcohol/wine, components/aromatic-bases/soffritto, methods/sear-saute]
+components: [meat/beef-veal/cuts/oxtail, ingredients/cured-meats/guanciale-pancetta, components/sauces/puree-bodied/tomato-sauces, ingredients/vegetables/stems-shoots/celery, ingredients/alcohol/wine, components/aromatic-bases/soffritto]
 contains: []
 status: done
 ---
@@ -18,7 +18,7 @@ status: done
 **Lineage:** the *vaccinari* were the butchers and slaughterers of Rome's cattle, working in the Rione Regola and later the Testaccio slaughterhouse, which opened in 1890. Part of their pay was the *quinto quarto,* the "fifth quarter" left after the best cuts had gone to the rich: tail, tripe, head, feet, offal. Their families made a cooking of it, and the tavern kitchens round the abattoir became the trattorie of Testaccio. Coda alla vaccinara is its most famous dish: a tough, fatty, bony cut, cooked until it is the best thing on the table.
 
 **Components:**
-- Oxtail (→ `meat/beef-veal/cuts/oxtail`), braised for hours (→ `methods/braise-stew`).
+- Oxtail (→ `meat/beef-veal/cuts/oxtail`), braised for hours.
 - Rendered pork fat from guanciale or lardo (→ `ingredients/cured-meats/guanciale-pancetta`).
 - A soffritto of onion, carrot and celery (→ `components/aromatic-bases/soffritto`), dry white wine (→ `ingredients/alcohol/wine`), and peeled tomatoes (→ `components/sauces/puree-bodied/tomato-sauces`).
 - Celery (→ `ingredients/vegetables/stems-shoots/celery`), a lot of it, added at the end.
@@ -45,7 +45,7 @@ status: done
 **Sequence:**
 1. **Trim and dry.** Cut off the thickest outer fat from the pieces and pat them dry. Salt them.
 2. **Render the fat.** Put the diced guanciale in a wide, heavy pot (a Dutch oven) over a low heat for 10 minutes, until the fat has run and the pieces are crisp.
-3. **Brown the oxtail,** in batches, in the fat over a medium-high heat, 3–4 minutes a side, until deeply browned. Do not crowd the pot. Lift out each batch (→ `methods/sear-saute`).
+3. **Brown the oxtail,** in batches, in the fat over a medium-high heat, 3–4 minutes a side, until deeply browned. Do not crowd the pot. Lift out each batch.
 4. **Soffritto:** pour off all but 3 tablespoons of fat. Cook the onion, carrot, chopped celery, garlic and cloves over a medium heat for 10 minutes, until soft and golden.
 5. **Wine:** pour in the wine and scrape up the browned bits. Let it bubble until almost gone.
 6. **Braise:** return the oxtail. Add the tomatoes, a little hot water so the meat is just covered, salt and pepper. Bring to a bare tremble, cover, and cook in a 150 °C oven, or on the lowest hob heat, for 3½ to 4 hours. Turn the pieces once or twice. It is done when the meat slides off the bone with no resistance.

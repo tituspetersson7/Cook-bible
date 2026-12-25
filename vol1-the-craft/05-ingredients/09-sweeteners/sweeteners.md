@@ -87,6 +87,10 @@ Sucrose is one glucose and one fructose joined. Heated with acid, or by an enzym
 - **Honey crystallises** in the cold. It is not spoilt: warm the jar in water at 40–50 °C to melt it.
 - **Syrups and honey** keep indefinitely, closed, at room temperature.
 
+## Safety
+
+**No honey for a child under one year,** raw, cooked or in a sauce. It can carry spores of *Clostridium botulinum*, which rarely trouble anyone older but can grow in an infant's gut and cause infant botulism (ANSES, *Honey should not be fed to infants under one year of age*).
+
 ## Uses
 
 - **As a seasoning,** to balance acid and salt in sauces, dressings and braises.

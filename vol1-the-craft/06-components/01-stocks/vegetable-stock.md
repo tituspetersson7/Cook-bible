@@ -100,7 +100,7 @@ Often not. A vegetable soup can make its own stock in the pot: sweat the aromati
 
 ## Derivatives
 
-- **Brown vegetable stock:** the vegetables roasted dark first (link brown stock).
+- **Brown vegetable stock:** the vegetables roasted dark first (→ `components/stocks/brown-stock`).
 - **Court-bouillon:** a vegetable stock sharpened with wine or vinegar, for poaching fish and shellfish.
 - **Vegetarian velouté:** thickened with a blond roux.
 - **Mushroom stock:** with a large share of mushrooms, for risotto and dark vegetarian sauces.
